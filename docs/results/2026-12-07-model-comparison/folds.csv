@@ -1,0 +1,25 @@
+session,device,distance_m,fold
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,earpiece B class,0.5,1
+2026-11-22-calib-phone-phone-b-1.5m,phone B,1.5,1
+2026-11-22-calib-phone-phone-b-3.5m,phone B,3.5,1
+2026-11-22-calib-phone-phone-c-class-1.5m,phone C class,1.5,1
+2026-11-22-calib-phone-phone-c-class-2m,phone C class,2.0,1
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,earpiece B class,3.5,2
+2026-11-22-calib-phone-phone-b-0.5m,phone B,0.5,2
+2026-11-22-calib-phone-phone-b-class-0.5m,phone B class,0.5,2
+2026-11-22-calib-phone-phone-b-class-1m,phone B class,1.0,2
+2026-11-22-calib-phone-phone-c-class-2.5m,phone C class,2.5,2
+2026-11-22-calib-earpiece-earpiece-b-class-3m,earpiece B class,3.0,3
+2026-11-22-calib-phone-phone-b-2m,phone B,2.0,3
+2026-11-22-calib-phone-phone-b-3m,phone B,3.0,3
+2026-11-22-calib-phone-phone-c-class-1m,phone C class,1.0,3
+2026-11-22-calib-phone-phone-c-class-3.5m,phone C class,3.5,3
+2026-11-22-calib-earpiece-earpiece-b-class-1m,earpiece B class,1.0,4
+2026-11-22-calib-earpiece-earpiece-b-class-2m,earpiece B class,2.0,4
+2026-11-22-calib-phone-phone-b-2.5m,phone B,2.5,4
+2026-11-22-calib-phone-phone-c-class-0.5m,phone C class,0.5,4
+2026-11-22-calib-phone-phone-c-class-3m,phone C class,3.0,4
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,earpiece B class,1.5,5
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,earpiece B class,2.5,5
+2026-11-22-calib-phone-phone-b-1m,phone B,1.0,5
+2026-11-22-calib-phone-phone-b-class-1.5m,phone B class,1.5,5

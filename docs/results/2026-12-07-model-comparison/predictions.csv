@@ -1,0 +1,1257 @@
+session,t_start,device,distance_m,fold,true_band,rssi_median,pred_threshold_session,pred_logistic_session,pred_tree_session,pred_forest_session,pred_threshold_device,pred_logistic_device,pred_tree_device,pred_forest_device
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347326777,earpiece B class,0.5,1,near,-59.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347327777,earpiece B class,0.5,1,near,-60.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347328777,earpiece B class,0.5,1,near,-65.0,near,near,not_near,not_near,near,near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347329777,earpiece B class,0.5,1,near,-70.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347330777,earpiece B class,0.5,1,near,-70.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347331777,earpiece B class,0.5,1,near,-70.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347332777,earpiece B class,0.5,1,near,-70.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347333777,earpiece B class,0.5,1,near,-70.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347334777,earpiece B class,0.5,1,near,-60.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347335777,earpiece B class,0.5,1,near,-60.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347336777,earpiece B class,0.5,1,near,-59.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347337777,earpiece B class,0.5,1,near,-56.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347338777,earpiece B class,0.5,1,near,-57.5,near,near,not_near,not_near,near,near,not_near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347339777,earpiece B class,0.5,1,near,-59.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347340777,earpiece B class,0.5,1,near,-59.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347341777,earpiece B class,0.5,1,near,-70.0,not_near,near,not_near,not_near,not_near,near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347342777,earpiece B class,0.5,1,near,-71.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347343777,earpiece B class,0.5,1,near,-71.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347344777,earpiece B class,0.5,1,near,-71.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347345777,earpiece B class,0.5,1,near,-71.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347346777,earpiece B class,0.5,1,near,-66.5,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347347777,earpiece B class,0.5,1,near,-60.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347348777,earpiece B class,0.5,1,near,-60.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347349777,earpiece B class,0.5,1,near,-60.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347350777,earpiece B class,0.5,1,near,-60.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347351777,earpiece B class,0.5,1,near,-60.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347352777,earpiece B class,0.5,1,near,-60.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347353777,earpiece B class,0.5,1,near,-60.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347354777,earpiece B class,0.5,1,near,-60.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347355777,earpiece B class,0.5,1,near,-63.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347356777,earpiece B class,0.5,1,near,-65.0,near,not_near,not_near,not_near,near,near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347357777,earpiece B class,0.5,1,near,-65.0,near,not_near,not_near,not_near,near,near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347358777,earpiece B class,0.5,1,near,-68.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347359777,earpiece B class,0.5,1,near,-66.5,near,not_near,near,not_near,near,near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347360777,earpiece B class,0.5,1,near,-64.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347361777,earpiece B class,0.5,1,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347362777,earpiece B class,0.5,1,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347363777,earpiece B class,0.5,1,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347364777,earpiece B class,0.5,1,near,-60.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347365777,earpiece B class,0.5,1,near,-60.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347366777,earpiece B class,0.5,1,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347367777,earpiece B class,0.5,1,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347368777,earpiece B class,0.5,1,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347369777,earpiece B class,0.5,1,near,-63.5,near,near,near,not_near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347370777,earpiece B class,0.5,1,near,-70.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347371777,earpiece B class,0.5,1,near,-70.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347372777,earpiece B class,0.5,1,near,-71.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347373777,earpiece B class,0.5,1,near,-71.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347374777,earpiece B class,0.5,1,near,-71.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347375777,earpiece B class,0.5,1,near,-70.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347376777,earpiece B class,0.5,1,near,-70.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347377777,earpiece B class,0.5,1,near,-69.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347378777,earpiece B class,0.5,1,near,-65.0,near,not_near,near,not_near,near,near,near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347379777,earpiece B class,0.5,1,near,-69.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-0.5m,1795347380777,earpiece B class,0.5,1,near,-69.0,not_near,near,not_near,not_near,not_near,near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347551821,earpiece B class,1.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347552821,earpiece B class,1.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347553821,earpiece B class,1.5,5,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347554821,earpiece B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347555821,earpiece B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347556821,earpiece B class,1.5,5,not_near,-88.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347557821,earpiece B class,1.5,5,not_near,-88.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347558821,earpiece B class,1.5,5,not_near,-87.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347559821,earpiece B class,1.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347560821,earpiece B class,1.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347561821,earpiece B class,1.5,5,not_near,-83.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347562821,earpiece B class,1.5,5,not_near,-82.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347563821,earpiece B class,1.5,5,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347564821,earpiece B class,1.5,5,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347565821,earpiece B class,1.5,5,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347566821,earpiece B class,1.5,5,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347567821,earpiece B class,1.5,5,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347568821,earpiece B class,1.5,5,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347569821,earpiece B class,1.5,5,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347570821,earpiece B class,1.5,5,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347571821,earpiece B class,1.5,5,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347572821,earpiece B class,1.5,5,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347573821,earpiece B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347574821,earpiece B class,1.5,5,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347575821,earpiece B class,1.5,5,not_near,-82.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347576821,earpiece B class,1.5,5,not_near,-84.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347577821,earpiece B class,1.5,5,not_near,-84.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347578821,earpiece B class,1.5,5,not_near,-84.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347579821,earpiece B class,1.5,5,not_near,-87.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347580821,earpiece B class,1.5,5,not_near,-88.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347581821,earpiece B class,1.5,5,not_near,-88.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347582821,earpiece B class,1.5,5,not_near,-84.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347583821,earpiece B class,1.5,5,not_near,-84.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347584821,earpiece B class,1.5,5,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347585821,earpiece B class,1.5,5,not_near,-84.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347586821,earpiece B class,1.5,5,not_near,-84.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347587821,earpiece B class,1.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347588821,earpiece B class,1.5,5,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347589821,earpiece B class,1.5,5,not_near,-87.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347590821,earpiece B class,1.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347591821,earpiece B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347592821,earpiece B class,1.5,5,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347593821,earpiece B class,1.5,5,not_near,-87.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347594821,earpiece B class,1.5,5,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347595821,earpiece B class,1.5,5,not_near,-89.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347596821,earpiece B class,1.5,5,not_near,-87.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347597821,earpiece B class,1.5,5,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347598821,earpiece B class,1.5,5,not_near,-85.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347599821,earpiece B class,1.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347600821,earpiece B class,1.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347601821,earpiece B class,1.5,5,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347602821,earpiece B class,1.5,5,not_near,-84.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347603821,earpiece B class,1.5,5,not_near,-84.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347604821,earpiece B class,1.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1.5m,1795347605821,earpiece B class,1.5,5,not_near,-84.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347434370,earpiece B class,1.0,4,not_near,-68.5,near,near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347435370,earpiece B class,1.0,4,not_near,-68.0,near,near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347436370,earpiece B class,1.0,4,not_near,-68.0,near,near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347437370,earpiece B class,1.0,4,not_near,-68.5,near,near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347438370,earpiece B class,1.0,4,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347439370,earpiece B class,1.0,4,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347440370,earpiece B class,1.0,4,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347441370,earpiece B class,1.0,4,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347442370,earpiece B class,1.0,4,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347443370,earpiece B class,1.0,4,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347444370,earpiece B class,1.0,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347445370,earpiece B class,1.0,4,not_near,-75.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347446370,earpiece B class,1.0,4,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347447370,earpiece B class,1.0,4,not_near,-74.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347448370,earpiece B class,1.0,4,not_near,-71.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347449370,earpiece B class,1.0,4,not_near,-69.5,near,near,near,near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347450370,earpiece B class,1.0,4,not_near,-68.0,near,near,not_near,not_near,not_near,near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347451370,earpiece B class,1.0,4,not_near,-68.0,near,near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347452370,earpiece B class,1.0,4,not_near,-67.5,near,near,not_near,near,near,near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347453370,earpiece B class,1.0,4,not_near,-73.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347454370,earpiece B class,1.0,4,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347455370,earpiece B class,1.0,4,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347456370,earpiece B class,1.0,4,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347457370,earpiece B class,1.0,4,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347458370,earpiece B class,1.0,4,not_near,-70.0,near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347459370,earpiece B class,1.0,4,not_near,-71.0,near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347460370,earpiece B class,1.0,4,not_near,-73.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347461370,earpiece B class,1.0,4,not_near,-73.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347462370,earpiece B class,1.0,4,not_near,-69.0,near,near,not_near,near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347463370,earpiece B class,1.0,4,not_near,-56.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347464370,earpiece B class,1.0,4,not_near,-56.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347465370,earpiece B class,1.0,4,not_near,-55.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347466370,earpiece B class,1.0,4,not_near,-55.5,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347467370,earpiece B class,1.0,4,not_near,-57.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347468370,earpiece B class,1.0,4,not_near,-63.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347469370,earpiece B class,1.0,4,not_near,-63.0,near,near,near,near,near,near,near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347470370,earpiece B class,1.0,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347471370,earpiece B class,1.0,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347472370,earpiece B class,1.0,4,not_near,-81.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347473370,earpiece B class,1.0,4,not_near,-79.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347474370,earpiece B class,1.0,4,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347475370,earpiece B class,1.0,4,not_near,-69.0,near,near,not_near,near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347476370,earpiece B class,1.0,4,not_near,-68.0,near,near,not_near,near,not_near,near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347477370,earpiece B class,1.0,4,not_near,-68.5,near,near,not_near,not_near,not_near,near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347478370,earpiece B class,1.0,4,not_near,-67.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347479370,earpiece B class,1.0,4,not_near,-67.5,near,near,not_near,near,near,near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347480370,earpiece B class,1.0,4,not_near,-72.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347481370,earpiece B class,1.0,4,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347482370,earpiece B class,1.0,4,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347483370,earpiece B class,1.0,4,not_near,-76.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347484370,earpiece B class,1.0,4,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347485370,earpiece B class,1.0,4,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347486370,earpiece B class,1.0,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347487370,earpiece B class,1.0,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-1m,1795347488370,earpiece B class,1.0,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347787919,earpiece B class,2.5,5,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347788919,earpiece B class,2.5,5,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347789919,earpiece B class,2.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347790919,earpiece B class,2.5,5,not_near,-82.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347791919,earpiece B class,2.5,5,not_near,-79.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347792919,earpiece B class,2.5,5,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347793919,earpiece B class,2.5,5,not_near,-82.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347794919,earpiece B class,2.5,5,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347795919,earpiece B class,2.5,5,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347796919,earpiece B class,2.5,5,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347797919,earpiece B class,2.5,5,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347798919,earpiece B class,2.5,5,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347799919,earpiece B class,2.5,5,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347800919,earpiece B class,2.5,5,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347801919,earpiece B class,2.5,5,not_near,-81.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347802919,earpiece B class,2.5,5,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347803919,earpiece B class,2.5,5,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347804919,earpiece B class,2.5,5,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347805919,earpiece B class,2.5,5,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347806919,earpiece B class,2.5,5,not_near,-83.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347807919,earpiece B class,2.5,5,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347808919,earpiece B class,2.5,5,not_near,-84.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347809919,earpiece B class,2.5,5,not_near,-84.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347810919,earpiece B class,2.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347811919,earpiece B class,2.5,5,not_near,-84.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347812919,earpiece B class,2.5,5,not_near,-84.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347813919,earpiece B class,2.5,5,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347814919,earpiece B class,2.5,5,not_near,-82.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347815919,earpiece B class,2.5,5,not_near,-84.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347816919,earpiece B class,2.5,5,not_near,-84.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347817919,earpiece B class,2.5,5,not_near,-84.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347818919,earpiece B class,2.5,5,not_near,-84.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347819919,earpiece B class,2.5,5,not_near,-84.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347820919,earpiece B class,2.5,5,not_near,-84.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347821919,earpiece B class,2.5,5,not_near,-84.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347822919,earpiece B class,2.5,5,not_near,-83.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347823919,earpiece B class,2.5,5,not_near,-83.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347824919,earpiece B class,2.5,5,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347825919,earpiece B class,2.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347826919,earpiece B class,2.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347827919,earpiece B class,2.5,5,not_near,-85.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347828919,earpiece B class,2.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347829919,earpiece B class,2.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347830919,earpiece B class,2.5,5,not_near,-84.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347831919,earpiece B class,2.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347832919,earpiece B class,2.5,5,not_near,-83.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347833919,earpiece B class,2.5,5,not_near,-83.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347834919,earpiece B class,2.5,5,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347835919,earpiece B class,2.5,5,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347836919,earpiece B class,2.5,5,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347837919,earpiece B class,2.5,5,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347838919,earpiece B class,2.5,5,not_near,-75.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347839919,earpiece B class,2.5,5,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2.5m,1795347840919,earpiece B class,2.5,5,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347639625,earpiece B class,2.0,4,not_near,-66.0,near,near,not_near,near,near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347640625,earpiece B class,2.0,4,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347641625,earpiece B class,2.0,4,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347642625,earpiece B class,2.0,4,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347643625,earpiece B class,2.0,4,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347644625,earpiece B class,2.0,4,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347645625,earpiece B class,2.0,4,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347646625,earpiece B class,2.0,4,not_near,-76.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347647625,earpiece B class,2.0,4,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347648625,earpiece B class,2.0,4,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347649625,earpiece B class,2.0,4,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347650625,earpiece B class,2.0,4,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347651625,earpiece B class,2.0,4,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347652625,earpiece B class,2.0,4,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347653625,earpiece B class,2.0,4,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347654625,earpiece B class,2.0,4,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347655625,earpiece B class,2.0,4,not_near,-69.0,near,near,near,near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347656625,earpiece B class,2.0,4,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347657625,earpiece B class,2.0,4,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347658625,earpiece B class,2.0,4,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347659625,earpiece B class,2.0,4,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347660625,earpiece B class,2.0,4,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347661625,earpiece B class,2.0,4,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347662625,earpiece B class,2.0,4,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347663625,earpiece B class,2.0,4,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347664625,earpiece B class,2.0,4,not_near,-79.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347665625,earpiece B class,2.0,4,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347666625,earpiece B class,2.0,4,not_near,-76.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347667625,earpiece B class,2.0,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347668625,earpiece B class,2.0,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347669625,earpiece B class,2.0,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347670625,earpiece B class,2.0,4,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347671625,earpiece B class,2.0,4,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347672625,earpiece B class,2.0,4,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347673625,earpiece B class,2.0,4,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347674625,earpiece B class,2.0,4,not_near,-71.0,near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347675625,earpiece B class,2.0,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347676625,earpiece B class,2.0,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347677625,earpiece B class,2.0,4,not_near,-64.0,near,near,near,near,near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347678625,earpiece B class,2.0,4,not_near,-64.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347679625,earpiece B class,2.0,4,not_near,-72.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347680625,earpiece B class,2.0,4,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347681625,earpiece B class,2.0,4,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347682625,earpiece B class,2.0,4,not_near,-79.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347683625,earpiece B class,2.0,4,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347684625,earpiece B class,2.0,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347685625,earpiece B class,2.0,4,not_near,-72.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347686625,earpiece B class,2.0,4,not_near,-72.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347687625,earpiece B class,2.0,4,not_near,-65.0,near,near,near,near,near,not_near,near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347688625,earpiece B class,2.0,4,not_near,-65.0,near,near,near,near,near,not_near,near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347689625,earpiece B class,2.0,4,not_near,-67.5,near,near,near,near,near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347690625,earpiece B class,2.0,4,not_near,-72.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347691625,earpiece B class,2.0,4,not_near,-75.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-2m,1795347692625,earpiece B class,2.0,4,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347923816,earpiece B class,3.5,2,not_near,-66.0,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347924816,earpiece B class,3.5,2,not_near,-72.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347928816,earpiece B class,3.5,2,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347929816,earpiece B class,3.5,2,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347930816,earpiece B class,3.5,2,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347931816,earpiece B class,3.5,2,not_near,-80.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347932816,earpiece B class,3.5,2,not_near,-80.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347933816,earpiece B class,3.5,2,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347934816,earpiece B class,3.5,2,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347935816,earpiece B class,3.5,2,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347936816,earpiece B class,3.5,2,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347937816,earpiece B class,3.5,2,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347938816,earpiece B class,3.5,2,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347939816,earpiece B class,3.5,2,not_near,-80.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347940816,earpiece B class,3.5,2,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347941816,earpiece B class,3.5,2,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347942816,earpiece B class,3.5,2,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347943816,earpiece B class,3.5,2,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347944816,earpiece B class,3.5,2,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347945816,earpiece B class,3.5,2,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347946816,earpiece B class,3.5,2,not_near,-86.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347947816,earpiece B class,3.5,2,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347948816,earpiece B class,3.5,2,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347949816,earpiece B class,3.5,2,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347950816,earpiece B class,3.5,2,not_near,-79.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347951816,earpiece B class,3.5,2,not_near,-79.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347952816,earpiece B class,3.5,2,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347953816,earpiece B class,3.5,2,not_near,-70.0,near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347954816,earpiece B class,3.5,2,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347955816,earpiece B class,3.5,2,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347956816,earpiece B class,3.5,2,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347957816,earpiece B class,3.5,2,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347958816,earpiece B class,3.5,2,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347959816,earpiece B class,3.5,2,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347960816,earpiece B class,3.5,2,not_near,-73.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347961816,earpiece B class,3.5,2,not_near,-74.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347962816,earpiece B class,3.5,2,not_near,-74.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347963816,earpiece B class,3.5,2,not_near,-74.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347964816,earpiece B class,3.5,2,not_near,-74.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347965816,earpiece B class,3.5,2,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347966816,earpiece B class,3.5,2,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347967816,earpiece B class,3.5,2,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347968816,earpiece B class,3.5,2,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347969816,earpiece B class,3.5,2,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347970816,earpiece B class,3.5,2,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347971816,earpiece B class,3.5,2,not_near,-79.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347972816,earpiece B class,3.5,2,not_near,-79.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347973816,earpiece B class,3.5,2,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347974816,earpiece B class,3.5,2,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347975816,earpiece B class,3.5,2,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347976816,earpiece B class,3.5,2,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3.5m,1795347977816,earpiece B class,3.5,2,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347858019,earpiece B class,3.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347859019,earpiece B class,3.0,3,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347860019,earpiece B class,3.0,3,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347861019,earpiece B class,3.0,3,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347862019,earpiece B class,3.0,3,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347863019,earpiece B class,3.0,3,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347864019,earpiece B class,3.0,3,not_near,-72.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347865019,earpiece B class,3.0,3,not_near,-72.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347866019,earpiece B class,3.0,3,not_near,-66.0,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347867019,earpiece B class,3.0,3,not_near,-71.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347868019,earpiece B class,3.0,3,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347869019,earpiece B class,3.0,3,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347870019,earpiece B class,3.0,3,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347871019,earpiece B class,3.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347872019,earpiece B class,3.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347873019,earpiece B class,3.0,3,not_near,-75.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347874019,earpiece B class,3.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347875019,earpiece B class,3.0,3,not_near,-79.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347876019,earpiece B class,3.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347877019,earpiece B class,3.0,3,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347878019,earpiece B class,3.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347879019,earpiece B class,3.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347880019,earpiece B class,3.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347881019,earpiece B class,3.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347882019,earpiece B class,3.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347883019,earpiece B class,3.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347884019,earpiece B class,3.0,3,not_near,-70.5,near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347885019,earpiece B class,3.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347886019,earpiece B class,3.0,3,not_near,-65.0,near,near,near,near,near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347887019,earpiece B class,3.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347888019,earpiece B class,3.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347889019,earpiece B class,3.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347890019,earpiece B class,3.0,3,not_near,-72.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347891019,earpiece B class,3.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347892019,earpiece B class,3.0,3,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347893019,earpiece B class,3.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347894019,earpiece B class,3.0,3,not_near,-79.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347895019,earpiece B class,3.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347896019,earpiece B class,3.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347897019,earpiece B class,3.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347898019,earpiece B class,3.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347899019,earpiece B class,3.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347900019,earpiece B class,3.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347901019,earpiece B class,3.0,3,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347902019,earpiece B class,3.0,3,not_near,-75.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347903019,earpiece B class,3.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347904019,earpiece B class,3.0,3,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347905019,earpiece B class,3.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347906019,earpiece B class,3.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347907019,earpiece B class,3.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347908019,earpiece B class,3.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347909019,earpiece B class,3.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347910019,earpiece B class,3.0,3,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347911019,earpiece B class,3.0,3,not_near,-79.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-earpiece-earpiece-b-class-3m,1795347912019,earpiece B class,3.0,3,not_near,-79.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-0.5m,1795335695807,phone B,0.5,2,near,-64.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335696807,phone B,0.5,2,near,-64.0,near,near,not_near,not_near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335697807,phone B,0.5,2,near,-63.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335698807,phone B,0.5,2,near,-63.5,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335699807,phone B,0.5,2,near,-64.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335700807,phone B,0.5,2,near,-63.5,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335701807,phone B,0.5,2,near,-66.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335702807,phone B,0.5,2,near,-66.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335703807,phone B,0.5,2,near,-65.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335704807,phone B,0.5,2,near,-65.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335705807,phone B,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335706807,phone B,0.5,2,near,-61.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335707807,phone B,0.5,2,near,-61.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335708807,phone B,0.5,2,near,-60.5,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335709807,phone B,0.5,2,near,-60.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335710807,phone B,0.5,2,near,-63.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335711807,phone B,0.5,2,near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335712807,phone B,0.5,2,near,-64.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335713807,phone B,0.5,2,near,-65.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335714807,phone B,0.5,2,near,-65.5,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335715807,phone B,0.5,2,near,-64.5,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335716807,phone B,0.5,2,near,-64.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335717807,phone B,0.5,2,near,-64.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335718807,phone B,0.5,2,near,-63.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335719807,phone B,0.5,2,near,-63.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335720807,phone B,0.5,2,near,-64.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335721807,phone B,0.5,2,near,-63.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335722807,phone B,0.5,2,near,-63.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335723807,phone B,0.5,2,near,-63.5,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335724807,phone B,0.5,2,near,-64.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335725807,phone B,0.5,2,near,-64.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335726807,phone B,0.5,2,near,-63.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335727807,phone B,0.5,2,near,-64.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335728807,phone B,0.5,2,near,-65.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335729807,phone B,0.5,2,near,-66.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335730807,phone B,0.5,2,near,-66.5,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335731807,phone B,0.5,2,near,-67.5,near,near,near,not_near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335732807,phone B,0.5,2,near,-67.0,near,near,near,not_near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335733807,phone B,0.5,2,near,-67.0,near,near,near,not_near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335734807,phone B,0.5,2,near,-66.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335735807,phone B,0.5,2,near,-63.5,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335736807,phone B,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335737807,phone B,0.5,2,near,-62.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335738807,phone B,0.5,2,near,-62.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335739807,phone B,0.5,2,near,-61.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335740807,phone B,0.5,2,near,-62.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335741807,phone B,0.5,2,near,-62.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335742807,phone B,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335743807,phone B,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335744807,phone B,0.5,2,near,-62.5,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335745807,phone B,0.5,2,near,-62.5,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335746807,phone B,0.5,2,near,-63.5,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335747807,phone B,0.5,2,near,-64.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335748807,phone B,0.5,2,near,-63.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-0.5m,1795335749807,phone B,0.5,2,near,-63.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1.5m,1795336073100,phone B,1.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336074100,phone B,1.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336075100,phone B,1.5,1,not_near,-76.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336076100,phone B,1.5,1,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336077100,phone B,1.5,1,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336078100,phone B,1.5,1,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336079100,phone B,1.5,1,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336080100,phone B,1.5,1,not_near,-73.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336081100,phone B,1.5,1,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336082100,phone B,1.5,1,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336083100,phone B,1.5,1,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336084100,phone B,1.5,1,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336085100,phone B,1.5,1,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336086100,phone B,1.5,1,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336087100,phone B,1.5,1,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336088100,phone B,1.5,1,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336089100,phone B,1.5,1,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336090100,phone B,1.5,1,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336091100,phone B,1.5,1,not_near,-85.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336092100,phone B,1.5,1,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336093100,phone B,1.5,1,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336094100,phone B,1.5,1,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336095100,phone B,1.5,1,not_near,-82.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336096100,phone B,1.5,1,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336097100,phone B,1.5,1,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336098100,phone B,1.5,1,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336099100,phone B,1.5,1,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336100100,phone B,1.5,1,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336101100,phone B,1.5,1,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336102100,phone B,1.5,1,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336103100,phone B,1.5,1,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336104100,phone B,1.5,1,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336105100,phone B,1.5,1,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336106100,phone B,1.5,1,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336107100,phone B,1.5,1,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336108100,phone B,1.5,1,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336109100,phone B,1.5,1,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336110100,phone B,1.5,1,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336111100,phone B,1.5,1,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336112100,phone B,1.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336113100,phone B,1.5,1,not_near,-75.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336114100,phone B,1.5,1,not_near,-73.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336115100,phone B,1.5,1,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336116100,phone B,1.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336117100,phone B,1.5,1,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336118100,phone B,1.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336119100,phone B,1.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336120100,phone B,1.5,1,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336121100,phone B,1.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336122100,phone B,1.5,1,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336123100,phone B,1.5,1,not_near,-79.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336124100,phone B,1.5,1,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336125100,phone B,1.5,1,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336126100,phone B,1.5,1,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1.5m,1795336127100,phone B,1.5,1,not_near,-72.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-1m,1795335974738,phone B,1.0,5,not_near,-67.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795335975738,phone B,1.0,5,not_near,-61.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795335976738,phone B,1.0,5,not_near,-57.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795335977738,phone B,1.0,5,not_near,-57.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795335978738,phone B,1.0,5,not_near,-56.5,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795335979738,phone B,1.0,5,not_near,-68.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795335980738,phone B,1.0,5,not_near,-68.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795335981738,phone B,1.0,5,not_near,-68.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795335982738,phone B,1.0,5,not_near,-65.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795335983738,phone B,1.0,5,not_near,-67.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795335984738,phone B,1.0,5,not_near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795335985738,phone B,1.0,5,not_near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795335986738,phone B,1.0,5,not_near,-66.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795335987738,phone B,1.0,5,not_near,-68.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795335988738,phone B,1.0,5,not_near,-66.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795335989738,phone B,1.0,5,not_near,-69.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795335990738,phone B,1.0,5,not_near,-71.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795335991738,phone B,1.0,5,not_near,-68.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795335992738,phone B,1.0,5,not_near,-66.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795335993738,phone B,1.0,5,not_near,-67.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795335994738,phone B,1.0,5,not_near,-69.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795335995738,phone B,1.0,5,not_near,-68.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795335996738,phone B,1.0,5,not_near,-69.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795335997738,phone B,1.0,5,not_near,-68.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795335998738,phone B,1.0,5,not_near,-67.5,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795335999738,phone B,1.0,5,not_near,-65.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336000738,phone B,1.0,5,not_near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336001738,phone B,1.0,5,not_near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336002738,phone B,1.0,5,not_near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336003738,phone B,1.0,5,not_near,-69.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336004738,phone B,1.0,5,not_near,-69.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336005738,phone B,1.0,5,not_near,-69.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336006738,phone B,1.0,5,not_near,-69.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336007738,phone B,1.0,5,not_near,-69.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795336008738,phone B,1.0,5,not_near,-69.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336009738,phone B,1.0,5,not_near,-68.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795336010738,phone B,1.0,5,not_near,-67.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795336011738,phone B,1.0,5,not_near,-66.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336012738,phone B,1.0,5,not_near,-64.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336013738,phone B,1.0,5,not_near,-64.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336014738,phone B,1.0,5,not_near,-63.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336015738,phone B,1.0,5,not_near,-63.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336016738,phone B,1.0,5,not_near,-64.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336017738,phone B,1.0,5,not_near,-64.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336018738,phone B,1.0,5,not_near,-68.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795336019738,phone B,1.0,5,not_near,-70.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795336020738,phone B,1.0,5,not_near,-70.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795336021738,phone B,1.0,5,not_near,-68.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795336022738,phone B,1.0,5,not_near,-68.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795336023738,phone B,1.0,5,not_near,-68.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795336024738,phone B,1.0,5,not_near,-67.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-b-1m,1795336025738,phone B,1.0,5,not_near,-65.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336026738,phone B,1.0,5,not_near,-66.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336027738,phone B,1.0,5,not_near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-1m,1795336028738,phone B,1.0,5,not_near,-63.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-2.5m,1795336277714,phone B,2.5,4,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336278714,phone B,2.5,4,not_near,-84.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336279714,phone B,2.5,4,not_near,-84.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336280714,phone B,2.5,4,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336281714,phone B,2.5,4,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336282714,phone B,2.5,4,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336283714,phone B,2.5,4,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336284714,phone B,2.5,4,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336285714,phone B,2.5,4,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336286714,phone B,2.5,4,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336287714,phone B,2.5,4,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336288714,phone B,2.5,4,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336289714,phone B,2.5,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336290714,phone B,2.5,4,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336291714,phone B,2.5,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336292714,phone B,2.5,4,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336293714,phone B,2.5,4,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336294714,phone B,2.5,4,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336295714,phone B,2.5,4,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336296714,phone B,2.5,4,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336297714,phone B,2.5,4,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336298714,phone B,2.5,4,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336299714,phone B,2.5,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336300714,phone B,2.5,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336301714,phone B,2.5,4,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336302714,phone B,2.5,4,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336303714,phone B,2.5,4,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336304714,phone B,2.5,4,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336305714,phone B,2.5,4,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336306714,phone B,2.5,4,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336307714,phone B,2.5,4,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336308714,phone B,2.5,4,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336309714,phone B,2.5,4,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336310714,phone B,2.5,4,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336311714,phone B,2.5,4,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336312714,phone B,2.5,4,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336313714,phone B,2.5,4,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336314714,phone B,2.5,4,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336315714,phone B,2.5,4,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336316714,phone B,2.5,4,not_near,-75.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336317714,phone B,2.5,4,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336318714,phone B,2.5,4,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336319714,phone B,2.5,4,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336320714,phone B,2.5,4,not_near,-74.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336321714,phone B,2.5,4,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336322714,phone B,2.5,4,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336323714,phone B,2.5,4,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336324714,phone B,2.5,4,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336325714,phone B,2.5,4,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336326714,phone B,2.5,4,not_near,-81.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336327714,phone B,2.5,4,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336328714,phone B,2.5,4,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336329714,phone B,2.5,4,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336330714,phone B,2.5,4,not_near,-80.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2.5m,1795336331714,phone B,2.5,4,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336210912,phone B,2.0,3,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336211912,phone B,2.0,3,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336212912,phone B,2.0,3,not_near,-84.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336213912,phone B,2.0,3,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336214912,phone B,2.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336215912,phone B,2.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336216912,phone B,2.0,3,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336217912,phone B,2.0,3,not_near,-73.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336218912,phone B,2.0,3,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336219912,phone B,2.0,3,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336220912,phone B,2.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336221912,phone B,2.0,3,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336222912,phone B,2.0,3,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336223912,phone B,2.0,3,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336224912,phone B,2.0,3,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336225912,phone B,2.0,3,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336226912,phone B,2.0,3,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336227912,phone B,2.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336228912,phone B,2.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336229912,phone B,2.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336230912,phone B,2.0,3,not_near,-76.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336231912,phone B,2.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336232912,phone B,2.0,3,not_near,-76.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336233912,phone B,2.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336234912,phone B,2.0,3,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336235912,phone B,2.0,3,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336236912,phone B,2.0,3,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336237912,phone B,2.0,3,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336238912,phone B,2.0,3,not_near,-80.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336239912,phone B,2.0,3,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336240912,phone B,2.0,3,not_near,-81.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336241912,phone B,2.0,3,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336242912,phone B,2.0,3,not_near,-82.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336243912,phone B,2.0,3,not_near,-82.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336244912,phone B,2.0,3,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336245912,phone B,2.0,3,not_near,-80.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336246912,phone B,2.0,3,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336247912,phone B,2.0,3,not_near,-79.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336248912,phone B,2.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336249912,phone B,2.0,3,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336250912,phone B,2.0,3,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336251912,phone B,2.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336252912,phone B,2.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336253912,phone B,2.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336254912,phone B,2.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336255912,phone B,2.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336256912,phone B,2.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336257912,phone B,2.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336258912,phone B,2.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336259912,phone B,2.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336260912,phone B,2.0,3,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336261912,phone B,2.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336262912,phone B,2.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-2m,1795336263912,phone B,2.0,3,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336471903,phone B,3.5,1,not_near,-89.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336472903,phone B,3.5,1,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336473903,phone B,3.5,1,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336474903,phone B,3.5,1,not_near,-87.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336475903,phone B,3.5,1,not_near,-87.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336476903,phone B,3.5,1,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336477903,phone B,3.5,1,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336478903,phone B,3.5,1,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336479903,phone B,3.5,1,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336480903,phone B,3.5,1,not_near,-89.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336481903,phone B,3.5,1,not_near,-89.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336482903,phone B,3.5,1,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336483903,phone B,3.5,1,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336484903,phone B,3.5,1,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336485903,phone B,3.5,1,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336486903,phone B,3.5,1,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336487903,phone B,3.5,1,not_near,-86.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336488903,phone B,3.5,1,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336489903,phone B,3.5,1,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336490903,phone B,3.5,1,not_near,-89.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336491903,phone B,3.5,1,not_near,-89.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336492903,phone B,3.5,1,not_near,-89.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336493903,phone B,3.5,1,not_near,-89.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336494903,phone B,3.5,1,not_near,-89.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336495903,phone B,3.5,1,not_near,-88.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336496903,phone B,3.5,1,not_near,-86.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336497903,phone B,3.5,1,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336498903,phone B,3.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336499903,phone B,3.5,1,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336500903,phone B,3.5,1,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336501903,phone B,3.5,1,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336502903,phone B,3.5,1,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336503903,phone B,3.5,1,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336504903,phone B,3.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336505903,phone B,3.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336506903,phone B,3.5,1,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336507903,phone B,3.5,1,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336508903,phone B,3.5,1,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336509903,phone B,3.5,1,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336510903,phone B,3.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336511903,phone B,3.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336512903,phone B,3.5,1,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336513903,phone B,3.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336514903,phone B,3.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336515903,phone B,3.5,1,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336516903,phone B,3.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336517903,phone B,3.5,1,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336518903,phone B,3.5,1,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336519903,phone B,3.5,1,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336520903,phone B,3.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336521903,phone B,3.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336522903,phone B,3.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336523903,phone B,3.5,1,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336524903,phone B,3.5,1,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336525903,phone B,3.5,1,not_near,-76.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3.5m,1795336526903,phone B,3.5,1,not_near,-76.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336337918,phone B,3.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336338918,phone B,3.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336339918,phone B,3.0,3,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336340918,phone B,3.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336341918,phone B,3.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336342918,phone B,3.0,3,not_near,-76.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336343918,phone B,3.0,3,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336344918,phone B,3.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336345918,phone B,3.0,3,not_near,-76.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336346918,phone B,3.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336347918,phone B,3.0,3,not_near,-81.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336348918,phone B,3.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336349918,phone B,3.0,3,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336350918,phone B,3.0,3,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336351918,phone B,3.0,3,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336352918,phone B,3.0,3,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336353918,phone B,3.0,3,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336354918,phone B,3.0,3,not_near,-80.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336355918,phone B,3.0,3,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336356918,phone B,3.0,3,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336357918,phone B,3.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336358918,phone B,3.0,3,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336359918,phone B,3.0,3,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336360918,phone B,3.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336361918,phone B,3.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336362918,phone B,3.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336363918,phone B,3.0,3,not_near,-82.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336364918,phone B,3.0,3,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336365918,phone B,3.0,3,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336366918,phone B,3.0,3,not_near,-84.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336367918,phone B,3.0,3,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336368918,phone B,3.0,3,not_near,-84.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336369918,phone B,3.0,3,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336370918,phone B,3.0,3,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336371918,phone B,3.0,3,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336372918,phone B,3.0,3,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336373918,phone B,3.0,3,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336374918,phone B,3.0,3,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336375918,phone B,3.0,3,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336376918,phone B,3.0,3,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336377918,phone B,3.0,3,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336378918,phone B,3.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336379918,phone B,3.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336380918,phone B,3.0,3,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336381918,phone B,3.0,3,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336382918,phone B,3.0,3,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336383918,phone B,3.0,3,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336384918,phone B,3.0,3,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336385918,phone B,3.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336386918,phone B,3.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336387918,phone B,3.0,3,not_near,-79.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336388918,phone B,3.0,3,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336389918,phone B,3.0,3,not_near,-81.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336390918,phone B,3.0,3,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-3m,1795336391918,phone B,3.0,3,not_near,-82.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341379915,phone B class,0.5,2,near,-63.0,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341380915,phone B class,0.5,2,near,-61.5,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341381915,phone B class,0.5,2,near,-61.5,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341382915,phone B class,0.5,2,near,-62.5,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341383915,phone B class,0.5,2,near,-62.0,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341384915,phone B class,0.5,2,near,-62.0,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341385915,phone B class,0.5,2,near,-62.0,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341386915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341387915,phone B class,0.5,2,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341388915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341389915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341390915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341391915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341392915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341393915,phone B class,0.5,2,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341394915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341395915,phone B class,0.5,2,near,-62.0,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341396915,phone B class,0.5,2,near,-62.0,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341397915,phone B class,0.5,2,near,-63.0,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341398915,phone B class,0.5,2,near,-63.0,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341399915,phone B class,0.5,2,near,-62.0,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341400915,phone B class,0.5,2,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341401915,phone B class,0.5,2,near,-63.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341402915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341403915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341404915,phone B class,0.5,2,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341405915,phone B class,0.5,2,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341406915,phone B class,0.5,2,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341407915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341408915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341409915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341410915,phone B class,0.5,2,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341411915,phone B class,0.5,2,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341412915,phone B class,0.5,2,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341413915,phone B class,0.5,2,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341414915,phone B class,0.5,2,near,-60.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341415915,phone B class,0.5,2,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341416915,phone B class,0.5,2,near,-61.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341417915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341418915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341419915,phone B class,0.5,2,near,-62.0,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341420915,phone B class,0.5,2,near,-61.5,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341421915,phone B class,0.5,2,near,-61.0,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341422915,phone B class,0.5,2,near,-61.0,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341423915,phone B class,0.5,2,near,-60.5,near,not_near,not_near,not_near,near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341424915,phone B class,0.5,2,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341425915,phone B class,0.5,2,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341426915,phone B class,0.5,2,near,-61.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341427915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341428915,phone B class,0.5,2,near,-62.0,near,near,not_near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341429915,phone B class,0.5,2,near,-60.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341430915,phone B class,0.5,2,near,-60.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341431915,phone B class,0.5,2,near,-60.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341432915,phone B class,0.5,2,near,-60.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-0.5m,1795341433915,phone B class,0.5,2,near,-60.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341577309,phone B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341578309,phone B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341579309,phone B class,1.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341580309,phone B class,1.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341581309,phone B class,1.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341582309,phone B class,1.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341583309,phone B class,1.5,5,not_near,-85.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341584309,phone B class,1.5,5,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341585309,phone B class,1.5,5,not_near,-90.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341586309,phone B class,1.5,5,not_near,-89.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341587309,phone B class,1.5,5,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341588309,phone B class,1.5,5,not_near,-86.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341589309,phone B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341590309,phone B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341591309,phone B class,1.5,5,not_near,-86.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341592309,phone B class,1.5,5,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341593309,phone B class,1.5,5,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341594309,phone B class,1.5,5,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341595309,phone B class,1.5,5,not_near,-87.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341596309,phone B class,1.5,5,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341597309,phone B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341598309,phone B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341599309,phone B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341600309,phone B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341601309,phone B class,1.5,5,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341602309,phone B class,1.5,5,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341603309,phone B class,1.5,5,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341604309,phone B class,1.5,5,not_near,-89.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341605309,phone B class,1.5,5,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341606309,phone B class,1.5,5,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341607309,phone B class,1.5,5,not_near,-87.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341608309,phone B class,1.5,5,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341609309,phone B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341610309,phone B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341611309,phone B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341612309,phone B class,1.5,5,not_near,-85.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341613309,phone B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341614309,phone B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341615309,phone B class,1.5,5,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341616309,phone B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341617309,phone B class,1.5,5,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341618309,phone B class,1.5,5,not_near,-86.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341619309,phone B class,1.5,5,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341620309,phone B class,1.5,5,not_near,-86.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341621309,phone B class,1.5,5,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341622309,phone B class,1.5,5,not_near,-85.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341623309,phone B class,1.5,5,not_near,-84.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341624309,phone B class,1.5,5,not_near,-86.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341625309,phone B class,1.5,5,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341626309,phone B class,1.5,5,not_near,-83.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341627309,phone B class,1.5,5,not_near,-83.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341628309,phone B class,1.5,5,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341629309,phone B class,1.5,5,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341630309,phone B class,1.5,5,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1.5m,1795341631309,phone B class,1.5,5,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341504096,phone B class,1.0,2,not_near,-72.0,not_near,near,not_near,not_near,not_near,near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341505096,phone B class,1.0,2,not_near,-72.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341506096,phone B class,1.0,2,not_near,-73.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341507096,phone B class,1.0,2,not_near,-73.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341508096,phone B class,1.0,2,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341509096,phone B class,1.0,2,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341510096,phone B class,1.0,2,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341511096,phone B class,1.0,2,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341512096,phone B class,1.0,2,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341513096,phone B class,1.0,2,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341514096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341515096,phone B class,1.0,2,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341516096,phone B class,1.0,2,not_near,-72.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341517096,phone B class,1.0,2,not_near,-72.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341518096,phone B class,1.0,2,not_near,-72.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341519096,phone B class,1.0,2,not_near,-73.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341520096,phone B class,1.0,2,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341521096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341522096,phone B class,1.0,2,not_near,-75.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341523096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341524096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341525096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341526096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341527096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341528096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341529096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341530096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341531096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341532096,phone B class,1.0,2,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341533096,phone B class,1.0,2,not_near,-75.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341534096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341535096,phone B class,1.0,2,not_near,-75.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341536096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341537096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341538096,phone B class,1.0,2,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341539096,phone B class,1.0,2,not_near,-75.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341540096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341541096,phone B class,1.0,2,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341542096,phone B class,1.0,2,not_near,-74.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341543096,phone B class,1.0,2,not_near,-73.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341544096,phone B class,1.0,2,not_near,-73.5,not_near,near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341545096,phone B class,1.0,2,not_near,-72.5,not_near,near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341546096,phone B class,1.0,2,not_near,-73.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341547096,phone B class,1.0,2,not_near,-73.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341548096,phone B class,1.0,2,not_near,-73.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341549096,phone B class,1.0,2,not_near,-72.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341550096,phone B class,1.0,2,not_near,-73.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341551096,phone B class,1.0,2,not_near,-73.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341552096,phone B class,1.0,2,not_near,-72.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341553096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341554096,phone B class,1.0,2,not_near,-75.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341555096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341556096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-b-class-1m,1795341557096,phone B class,1.0,2,not_near,-75.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342910177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342911177,phone C class,0.5,4,near,-65.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342912177,phone C class,0.5,4,near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342913177,phone C class,0.5,4,near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342914177,phone C class,0.5,4,near,-65.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342915177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342916177,phone C class,0.5,4,near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342917177,phone C class,0.5,4,near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342918177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342919177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342920177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342921177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342922177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342923177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342924177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342925177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342926177,phone C class,0.5,4,near,-64.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342927177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342928177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342929177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342930177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342931177,phone C class,0.5,4,near,-66.0,near,near,not_near,not_near,near,near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342932177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342933177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342934177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342935177,phone C class,0.5,4,near,-65.0,near,near,not_near,not_near,near,near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342936177,phone C class,0.5,4,near,-65.0,near,near,not_near,not_near,near,near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342937177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342938177,phone C class,0.5,4,near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342939177,phone C class,0.5,4,near,-66.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342940177,phone C class,0.5,4,near,-66.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342941177,phone C class,0.5,4,near,-65.5,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342942177,phone C class,0.5,4,near,-66.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342943177,phone C class,0.5,4,near,-66.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342944177,phone C class,0.5,4,near,-66.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342945177,phone C class,0.5,4,near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342946177,phone C class,0.5,4,near,-66.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342947177,phone C class,0.5,4,near,-66.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342948177,phone C class,0.5,4,near,-66.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342949177,phone C class,0.5,4,near,-66.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342950177,phone C class,0.5,4,near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342951177,phone C class,0.5,4,near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342952177,phone C class,0.5,4,near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342953177,phone C class,0.5,4,near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342954177,phone C class,0.5,4,near,-65.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342955177,phone C class,0.5,4,near,-66.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342956177,phone C class,0.5,4,near,-66.0,near,near,near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342957177,phone C class,0.5,4,near,-66.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342958177,phone C class,0.5,4,near,-66.0,near,near,not_near,near,near,near,not_near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342959177,phone C class,0.5,4,near,-65.0,near,near,not_near,near,near,near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342960177,phone C class,0.5,4,near,-64.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342961177,phone C class,0.5,4,near,-63.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342962177,phone C class,0.5,4,near,-64.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342963177,phone C class,0.5,4,near,-63.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-0.5m,1795342964177,phone C class,0.5,4,near,-63.0,near,near,near,near,near,near,near,near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343123242,phone C class,1.5,1,not_near,-93.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343124242,phone C class,1.5,1,not_near,-93.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343125242,phone C class,1.5,1,not_near,-89.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343126242,phone C class,1.5,1,not_near,-89.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343127242,phone C class,1.5,1,not_near,-92.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343128242,phone C class,1.5,1,not_near,-93.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343129242,phone C class,1.5,1,not_near,-93.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343130242,phone C class,1.5,1,not_near,-93.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343131242,phone C class,1.5,1,not_near,-93.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343132242,phone C class,1.5,1,not_near,-96.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343133242,phone C class,1.5,1,not_near,-96.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343134242,phone C class,1.5,1,not_near,-96.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343135242,phone C class,1.5,1,not_near,-94.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343136242,phone C class,1.5,1,not_near,-95.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343137242,phone C class,1.5,1,not_near,-93.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343138242,phone C class,1.5,1,not_near,-93.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343139242,phone C class,1.5,1,not_near,-93.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343140242,phone C class,1.5,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343141242,phone C class,1.5,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343142242,phone C class,1.5,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343143242,phone C class,1.5,1,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343144242,phone C class,1.5,1,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343145242,phone C class,1.5,1,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343146242,phone C class,1.5,1,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343147242,phone C class,1.5,1,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343148242,phone C class,1.5,1,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343149242,phone C class,1.5,1,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343150242,phone C class,1.5,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343151242,phone C class,1.5,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343152242,phone C class,1.5,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343153242,phone C class,1.5,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343154242,phone C class,1.5,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343155242,phone C class,1.5,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343156242,phone C class,1.5,1,not_near,-92.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343157242,phone C class,1.5,1,not_near,-92.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343158242,phone C class,1.5,1,not_near,-95.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343159242,phone C class,1.5,1,not_near,-96.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343160242,phone C class,1.5,1,not_near,-96.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343161242,phone C class,1.5,1,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343162242,phone C class,1.5,1,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343163242,phone C class,1.5,1,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343164242,phone C class,1.5,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343165242,phone C class,1.5,1,not_near,-90.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343166242,phone C class,1.5,1,not_near,-94.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343167242,phone C class,1.5,1,not_near,-94.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343168242,phone C class,1.5,1,not_near,-95.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343169242,phone C class,1.5,1,not_near,-96.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343170242,phone C class,1.5,1,not_near,-95.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343171242,phone C class,1.5,1,not_near,-93.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343172242,phone C class,1.5,1,not_near,-92.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343173242,phone C class,1.5,1,not_near,-91.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343174242,phone C class,1.5,1,not_near,-92.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1.5m,1795343175242,phone C class,1.5,1,not_near,-94.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343038918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343039918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343040918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343041918,phone C class,1.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343042918,phone C class,1.0,3,not_near,-76.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343043918,phone C class,1.0,3,not_near,-72.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343044918,phone C class,1.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343045918,phone C class,1.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343046918,phone C class,1.0,3,not_near,-77.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343047918,phone C class,1.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343048918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343049918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343050918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343051918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343052918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343053918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343054918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343055918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343056918,phone C class,1.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343057918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343058918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343059918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343060918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343061918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343062918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343063918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343064918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343065918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343066918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343067918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343068918,phone C class,1.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343069918,phone C class,1.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343070918,phone C class,1.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343071918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343072918,phone C class,1.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343073918,phone C class,1.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343074918,phone C class,1.0,3,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343075918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343076918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343077918,phone C class,1.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343078918,phone C class,1.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343079918,phone C class,1.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343080918,phone C class,1.0,3,not_near,-77.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343081918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343082918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343083918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343084918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343085918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343086918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343087918,phone C class,1.0,3,not_near,-78.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343088918,phone C class,1.0,3,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343089918,phone C class,1.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343090918,phone C class,1.0,3,not_near,-79.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343091918,phone C class,1.0,3,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-1m,1795343092918,phone C class,1.0,3,not_near,-78.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343293679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343294679,phone C class,2.5,2,not_near,-97.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343295679,phone C class,2.5,2,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343296679,phone C class,2.5,2,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343297679,phone C class,2.5,2,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343298679,phone C class,2.5,2,not_near,-99.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343299679,phone C class,2.5,2,not_near,-100.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343300679,phone C class,2.5,2,not_near,-101.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343301679,phone C class,2.5,2,not_near,-102.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343302679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343303679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343304679,phone C class,2.5,2,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343305679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343306679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343307679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343308679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343309679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343310679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343311679,phone C class,2.5,2,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343312679,phone C class,2.5,2,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343313679,phone C class,2.5,2,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343314679,phone C class,2.5,2,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343315679,phone C class,2.5,2,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343316679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343317679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343318679,phone C class,2.5,2,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343319679,phone C class,2.5,2,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343320679,phone C class,2.5,2,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343321679,phone C class,2.5,2,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343322679,phone C class,2.5,2,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343323679,phone C class,2.5,2,not_near,-93.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343324679,phone C class,2.5,2,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343325679,phone C class,2.5,2,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343326679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343327679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343328679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343329679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343330679,phone C class,2.5,2,not_near,-98.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343331679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343332679,phone C class,2.5,2,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343333679,phone C class,2.5,2,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343334679,phone C class,2.5,2,not_near,-94.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343335679,phone C class,2.5,2,not_near,-94.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343336679,phone C class,2.5,2,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343337679,phone C class,2.5,2,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343338679,phone C class,2.5,2,not_near,-92.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343339679,phone C class,2.5,2,not_near,-93.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343340679,phone C class,2.5,2,not_near,-91.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343341679,phone C class,2.5,2,not_near,-90.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343342679,phone C class,2.5,2,not_near,-90.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343343679,phone C class,2.5,2,not_near,-91.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343344679,phone C class,2.5,2,not_near,-92.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343345679,phone C class,2.5,2,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343346679,phone C class,2.5,2,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2.5m,1795343347679,phone C class,2.5,2,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343208839,phone C class,2.0,1,not_near,-94.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343209839,phone C class,2.0,1,not_near,-97.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343210839,phone C class,2.0,1,not_near,-96.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343211839,phone C class,2.0,1,not_near,-96.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343212839,phone C class,2.0,1,not_near,-96.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343213839,phone C class,2.0,1,not_near,-97.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343214839,phone C class,2.0,1,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343215839,phone C class,2.0,1,not_near,-93.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343216839,phone C class,2.0,1,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343217839,phone C class,2.0,1,not_near,-93.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343218839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343219839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343220839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343221839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343222839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343223839,phone C class,2.0,1,not_near,-94.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343224839,phone C class,2.0,1,not_near,-94.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343225839,phone C class,2.0,1,not_near,-94.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343226839,phone C class,2.0,1,not_near,-93.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343227839,phone C class,2.0,1,not_near,-94.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343228839,phone C class,2.0,1,not_near,-94.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343229839,phone C class,2.0,1,not_near,-94.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343230839,phone C class,2.0,1,not_near,-94.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343231839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343232839,phone C class,2.0,1,not_near,-94.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343233839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343234839,phone C class,2.0,1,not_near,-94.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343235839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343236839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343237839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343238839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343239839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343240839,phone C class,2.0,1,not_near,-101.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343241839,phone C class,2.0,1,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343242839,phone C class,2.0,1,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343243839,phone C class,2.0,1,not_near,-97.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343244839,phone C class,2.0,1,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343245839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343246839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343247839,phone C class,2.0,1,not_near,-94.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343248839,phone C class,2.0,1,not_near,-94.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343249839,phone C class,2.0,1,not_near,-94.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343250839,phone C class,2.0,1,not_near,-96.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343251839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343252839,phone C class,2.0,1,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343253839,phone C class,2.0,1,not_near,-95.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343254839,phone C class,2.0,1,not_near,-95.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343255839,phone C class,2.0,1,not_near,-94.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343256839,phone C class,2.0,1,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343257839,phone C class,2.0,1,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343258839,phone C class,2.0,1,not_near,-96.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343259839,phone C class,2.0,1,not_near,-97.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-2m,1795343260839,phone C class,2.0,1,not_near,-97.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343480038,phone C class,3.5,3,not_near,-100.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343481038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343482038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343483038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343484038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343485038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343486038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343487038,phone C class,3.5,3,not_near,-99.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343488038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343489038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343490038,phone C class,3.5,3,not_near,-98.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343491038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343492038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343493038,phone C class,3.5,3,not_near,-100.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343494038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343495038,phone C class,3.5,3,not_near,-100.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343496038,phone C class,3.5,3,not_near,-100.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343497038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343498038,phone C class,3.5,3,not_near,-98.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343499038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343500038,phone C class,3.5,3,not_near,-100.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343502038,phone C class,3.5,3,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343503038,phone C class,3.5,3,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343504038,phone C class,3.5,3,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343505038,phone C class,3.5,3,not_near,-88.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343506038,phone C class,3.5,3,not_near,-87.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343513038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343514038,phone C class,3.5,3,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343515038,phone C class,3.5,3,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343516038,phone C class,3.5,3,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343517038,phone C class,3.5,3,not_near,-98.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343518038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343519038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343520038,phone C class,3.5,3,not_near,-98.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343521038,phone C class,3.5,3,not_near,-98.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343522038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343523038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343524038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343525038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343526038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343527038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343528038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343529038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343530038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343531038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343532038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343533038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343534038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3.5m,1795343535038,phone C class,3.5,3,not_near,-99.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3m,1795343389838,phone C class,3.0,4,not_near,-90.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3m,1795343400838,phone C class,3.0,4,not_near,-95.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3m,1795343401838,phone C class,3.0,4,not_near,-92.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3m,1795343402838,phone C class,3.0,4,not_near,-92.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3m,1795343403838,phone C class,3.0,4,not_near,-92.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3m,1795343404838,phone C class,3.0,4,not_near,-92.0,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near
+2026-11-22-calib-phone-phone-c-class-3m,1795343405838,phone C class,3.0,4,not_near,-91.5,not_near,not_near,not_near,not_near,not_near,not_near,not_near,not_near

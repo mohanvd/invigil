@@ -1,0 +1,25 @@
+device,dist,windows,median_rssi,fn,fp
+earpiece B class,0.5,55,-64.0,29,0
+earpiece B class,1.0,55,-73.5,0,14
+earpiece B class,1.5,55,-85.0,0,0
+earpiece B class,2.0,54,-78.0,0,7
+earpiece B class,2.5,54,-82.75,0,0
+earpiece B class,3.0,55,-77.5,0,1
+earpiece B class,3.5,52,-80.0,0,0
+phone B,0.5,55,-63.5,4,0
+phone B,1.0,55,-67.0,0,55
+phone B,1.5,55,-78.0,0,0
+phone B,2.0,54,-78.0,0,0
+phone B,2.5,55,-77.5,0,0
+phone B,3.0,55,-79.0,0,0
+phone B,3.5,56,-79.0,0,0
+phone B class,0.5,55,-62.0,17,0
+phone B class,1.0,54,-74.0,0,0
+phone B class,1.5,55,-86.0,0,0
+phone C class,0.5,55,-65.0,3,0
+phone C class,1.0,55,-78.0,0,0
+phone C class,1.5,53,-95.0,0,0
+phone C class,2.0,53,-95.0,0,0
+phone C class,2.5,55,-98.0,0,0
+phone C class,3.0,7,-92.0,0,0
+phone C class,3.5,49,-99.0,0,0
