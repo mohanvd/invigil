@@ -84,5 +84,9 @@ export function createLiveSource(options: LiveOptions): DataSource {
     loadResults() {
       return Promise.resolve(null)
     },
+
+    publish(topicName, payload) {
+      if (client?.connected) client.publish(topicName, payload)
+    },
   }
 }

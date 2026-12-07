@@ -49,6 +49,17 @@ MAX_TS_MS = 9_999_999_999_999  # 2286-11-20
 _ADDR_RE = re.compile(r"[0-9a-f]{12}")
 _MFR_RE = re.compile(r"0x[0-9A-F]{4}")
 
+# Sent by the dashboard in the browser, not by a unit. They sit outside
+# invigil/node/ so the logger and the unit contract never see them
+# (docs/contract.md, Dashboard messages).
+DASHBOARD_ROOT = "invigil/dashboard"
+# The dashboard drew a new alert on screen. The live tests read this for DR4.
+ACK_TOPIC = f"{DASHBOARD_ROOT}/ack"
+ACK_FIELDS = ("ts", "node", "addr", "rx_ts", "shown_ts")
+# The dashboard is open, every 2 s, with the page it shows.
+PRESENCE_TOPIC = f"{DASHBOARD_ROOT}/presence"
+PRESENCE_FIELDS = ("ts", "page", "visible")
+
 
 class ContractError(ValueError):
     """A topic or payload does not follow the MQTT contract."""
@@ -163,6 +174,37 @@ def _validate_reading(reading: object) -> None:
     # null is allowed: many advertisements carry no manufacturer data.
     if mfr is not None and (not isinstance(mfr, str) or not _MFR_RE.fullmatch(mfr)):
         raise ContractError('reading mfr must be null or a company ID like "0x004C"')
+
+
+def validate_dashboard(topic_name: str, payload: object) -> dict:
+    """Check an ack or presence message from the dashboard. Raises ContractError."""
+    fields = {ACK_TOPIC: ACK_FIELDS, PRESENCE_TOPIC: PRESENCE_FIELDS}.get(topic_name)
+    if fields is None:
+        raise ContractError(f"topic is not {ACK_TOPIC} or {PRESENCE_TOPIC}")
+    if not isinstance(payload, dict):
+        raise ContractError("payload must be a JSON object")
+    missing = [k for k in fields if k not in payload]
+    if missing:
+        raise ContractError(f"missing field(s): {', '.join(missing)}")
+    extra = sorted(k for k in payload if k not in fields)
+    if extra:
+        raise ContractError(f"unexpected field(s): {', '.join(extra)}")
+    times = ("ts", "rx_ts", "shown_ts") if topic_name == ACK_TOPIC else ("ts",)
+    for key in times:
+        if _int(payload, key, 0, MAX_TS_MS) < MIN_TS_MS:
+            raise ContractError(f"{key} is too small: ms since epoch expected")
+    if topic_name == ACK_TOPIC:
+        if payload["node"] not in NODE_IDS:
+            raise ContractError("node must be one of " + ", ".join(NODE_IDS))
+        addr = payload["addr"]
+        if addr is not None and (not isinstance(addr, str) or not _ADDR_RE.fullmatch(addr)):
+            raise ContractError("addr must be null or a hashed address: 12 lowercase hex chars")
+    else:
+        if not isinstance(payload["page"], str) or not 1 <= len(payload["page"]) <= 32:
+            raise ContractError("page must be a page name of 1 to 32 chars")
+        if not isinstance(payload["visible"], bool):
+            raise ContractError("visible must be true or false")
+    return payload
 
 
 def ble_rows(payload: dict) -> list[dict]:

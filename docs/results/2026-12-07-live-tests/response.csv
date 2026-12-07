@@ -1,0 +1,11 @@
+run,trial,detected,addr,type,type_conf,band,band_conf,rssi,response_s,transport_s,detector_s,dashboard_s,alert_latency_s,clear_s
+R2,1,yes,cd583b6fa837,phone,0.823,near,0.799,-67,1.433,0.322,1.112,,,4.233
+R2,2,yes,e45388e86484,phone,0.839,near,0.617,-67,0.686,0.575,0.111,,,4.695
+R2,3,yes,3e01a0acb296,phone,0.87,not_near,0.726,-70,1.317,1.15,0.168,,,4.258
+R2,4,yes,2092041a38f2,phone,0.957,not_near,0.508,-66,2.286,2.177,0.11,,,5.188
+R2,5,yes,31cd37a935f0,phone,0.818,near,0.686,-54,0.563,0.45,0.112,,,4.587
+R2,6,yes,e7a6874cd6ec,phone,0.86,near,0.866,-61,1.47,1.36,0.11,,,4.792
+R2,7,yes,a29397d0b26e,phone,0.827,near,0.772,-70,1.631,1.521,0.11,,,5.137
+R2,8,yes,fabd99aaa82c,phone,0.834,not_near,0.988,-72,1.988,0.873,1.115,,,4.585
+R2,9,yes,440243ed4aa3,phone,0.823,not_near,0.64,-71,1.298,1.188,0.11,,,4.626
+R2,10,yes,346f91b0fc55,phone,0.838,not_near,1.0,-76,1.385,1.274,0.111,,,5.106

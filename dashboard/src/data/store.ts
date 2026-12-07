@@ -128,6 +128,7 @@ export function createHallStore(options: StoreOptions = {}): HallStore {
           bandConf: d.band_conf,
           rssi: d.rssi,
           lastTs: d.ts,
+          lastRxTs: rxTs,
         }
         state.alerts = state.alerts.map((a) => (a.id === key ? updated : a))
       } else {
@@ -143,6 +144,7 @@ export function createHallStore(options: StoreOptions = {}): HallStore {
           firstTs: d.ts,
           lastTs: d.ts,
           latencyMs: rxTs - d.ts,
+          lastRxTs: rxTs,
           state: "new",
         }
         state.alerts = [created, ...state.alerts]

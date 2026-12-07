@@ -1,0 +1,4 @@
+run,time,elapsed_s,addr,type,type_conf,band,rssi
+R3,02:14:40,84,4ccd5e76133b,phone,0.94,not_near,-85
+R3,02:15:09,112,8c397fe30fd4,phone,0.935,not_near,-84
+R3,02:19:13,357,375dadb2009c,phone,0.982,not_near,-84
