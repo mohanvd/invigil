@@ -2,3 +2,4 @@ run,test,started,fw,clock_offset_ms,min_rssi,whitelisted
 R2,response,2026-12-07 01:22 (approx.),0.3.0,246,-85,1
 R3,range: phone,2026-12-07 02:07:14,0.3.0,297,-85,1
 R4,falsealarm,2026-12-07 02:20:38,0.3.0,315,-85,2
+R5,response,2026-12-07 08:54:37,0.3.0,-309,-85,2
