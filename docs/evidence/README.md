@@ -10,3 +10,5 @@ Detailed tables behind the capstone portfolio of team 12323, kept here so the po
 | [model-errors.md](model-errors.md) | Errors of the near / not-near random forest by device and distance |
 | [replay-response.md](replay-response.md) | Time to the first alert in the replay of each calibration session |
 | [live-trials.md](live-trials.md) | The 20 live response trials and the 20 live range tries |
+| [latency-runs.md](latency-runs.md) | Latency of BLE readings from the unit to the laptop in the three runs of 600 s |
+| [clocks.md](clocks.md) | The laptop clock against NTP at each run, and what was done with each offset |
