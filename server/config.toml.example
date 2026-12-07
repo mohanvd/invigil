@@ -25,3 +25,17 @@ allowed = []
 # Devices weaker than this median RSSI (dBm) over a 5 s window are ignored,
 # so phones in neighbouring rooms do not raise alerts.
 min_rssi = -85
+
+[cloud]
+# Optional. A hosted MQTT broker that receives the alerts (the detection topic
+# only: hashed addresses, type, band, median RSSI; never raw readings) through a
+# Mosquitto bridge on the laptop, over TLS. Leave host empty to keep everything
+# on the laptop. The unit always talks to the laptop only, and detection keeps
+# working when the internet drops. See docs/setup.md (Cloud bridge).
+# Example: an EMQX Serverless deployment, port 8883 (TLS only).
+host = ""
+port = 8883
+username = ""
+password = ""
+# CA bundle for the broker's TLS certificate. Leave empty to use certifi's.
+cafile = ""

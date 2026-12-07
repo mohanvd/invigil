@@ -1,4 +1,4 @@
-"""Guided live tests: python -m invigil test response | range | falsealarm | whitelist.
+"""Guided live tests: python -m invigil test response | range | falsealarm | cloud | whitelist.
 
 One program watches the broker while you move a device around the room. It
 reads the same MQTT messages as the logger and the dashboard, and writes CSV
@@ -13,7 +13,12 @@ offset measured at the start of the run):
   transmitting;
 - alert latency (DR4): the alert drawn on the dashboard minus the ts of the
   last reading the detection used (docs/contract.md, Detections);
-- the dashboard's own ack gives the time the alert was drawn (Dashboard messages).
+- the dashboard's own ack gives the time the alert was drawn (Dashboard messages);
+- cloud: an alert published on the laptop is forwarded by the Mosquitto bridge to
+  the cloud broker, and this program also subscribes to the cloud broker, so it
+  sees each alert twice. The time back from the cloud (laptop to the cloud broker
+  and back) is an upper bound on the time the alert takes to reach the broker,
+  whose own arrival time cannot be seen from here.
 
 The unit scans for part of each cycle, so it can hear a device a little after
 it really started. The response time here starts at the first advertisement the
@@ -23,7 +28,9 @@ unit heard, which is the earliest moment the system could know about it.
 from __future__ import annotations
 
 import json
+import os
 import re
+import ssl
 import statistics
 import sys
 import threading
@@ -34,7 +41,9 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Callable
 
-from invigil import ROOT, monitor, ntp, procs, testreport
+import paho.mqtt.client as mqtt
+
+from invigil import ROOT, broker, monitor, ntp, procs, testreport
 from server import contract
 from server.config import DEFAULT_PATH, Config
 from server.detector import models_present
@@ -53,6 +62,9 @@ RANGE_SETTLE_S = 10.0
 FALSEALARM_MINUTES = 60.0
 ONLINE_S = monitor.ONLINE_S
 MAX_OFFSET_MS = 1000  # more than this and the numbers mean nothing
+CLOUD_ALERTS = 20
+CLOUD_MISSING_S = 10.0  # an alert not back from the cloud this long after the laptop got it is missing
+CLOUD_MAX_WAIT_S = 600.0  # give up if no alert at all arrives in this long
 
 
 def results_folder(day: date | None = None, base: Path | None = None) -> Path:
@@ -522,6 +534,111 @@ def run_falsealarm(hub: Hub, cfg: Config, folder: Path, minutes: float = FALSEAL
     })
     banner(f"DONE: {alerts} alert(s) in {ran_min:.1f} minutes. You can come back.", "done")
     return testreport.write_report(folder)
+
+
+# --- alerts to the cloud --------------------------------------------------------
+
+
+def connect_cloud(cloud, on_message) -> tuple[mqtt.Client, threading.Event, list[str]]:
+    """Subscribe to the alerts on the cloud broker, over TLS, in the background."""
+    ready = threading.Event()
+    errors: list[str] = []
+
+    def on_connect(client, userdata, flags, reason_code, properties):
+        if reason_code.is_failure:
+            errors.append(str(reason_code))
+            return
+        client.subscribe(broker.BRIDGE_TOPIC, qos=1)
+        ready.set()
+
+    client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id=f"invigil-cloudtest-{os.getpid()}")
+    client.username_pw_set(cloud.username, cloud.password)
+    client.tls_set(ca_certs=broker.ca_file(cloud), tls_version=ssl.PROTOCOL_TLS_CLIENT)
+    client.on_connect = on_connect
+    client.on_message = lambda c, u, msg: on_message(msg.topic, msg.payload)
+    client.reconnect_delay_set(min_delay=1, max_delay=5)
+    client.connect_async(cloud.host, cloud.port, keepalive=30)
+    client.loop_start()
+    return client, ready, errors
+
+
+def cloud_rows(local: list[Detection], back: dict, now_ms: float, missing_ms: float = CLOUD_MISSING_S * 1000) -> list[dict]:
+    """One row per alert the laptop published (allowed devices raise none): when it
+    reached the laptop and when it came back from the cloud. back maps (node, addr,
+    ts) to the arrival time of the cloud's copy. An alert still in flight is left out
+    until it comes back or is missing_ms old. All times are on the corrected clock."""
+    rows = []
+    for d in local:
+        p = d.p
+        if p["type"] == "allowed":
+            continue
+        rx = back.get((p["node"], p["addr"], p["ts"]))
+        if rx is None and now_ms - d.rx < missing_ms:
+            continue
+        rows.append({
+            "node": p["node"], "addr": p["addr"], "type": p["type"], "band": p["band"],
+            "received": rx is not None,
+            "local_s": (d.rx - p["ts"]) / 1000,
+            "cloud_back_s": None if rx is None else (rx - d.rx) / 1000,
+            "unit_to_cloud_s": None if rx is None else (rx - p["ts"]) / 1000,
+        })
+    return rows
+
+
+def run_cloud(hub: Hub, cfg: Config, folder: Path, alerts: int = CLOUD_ALERTS) -> Path:
+    if not cfg.cloud.enabled:
+        raise SystemExit("No cloud broker in server/config.toml [cloud]. See docs/setup.md (Cloud bridge).")
+    pf = require_preflight(hub, cfg, need_dashboard=False)
+    back: dict = {}
+    lock = threading.Lock()
+
+    def on_cloud(topic: str, raw: bytes) -> None:
+        rx = hub.clock_ms()
+        try:
+            node, kind = contract.parse_topic(topic)
+            p = contract.validate(kind, json.loads(raw), node)
+        except ValueError:
+            return
+        with lock:
+            back.setdefault((p["node"], p["addr"], p["ts"]), rx)
+
+    client, ready, errors = connect_cloud(cfg.cloud, on_cloud)
+    try:
+        if not ready.wait(15):
+            reason = errors[0] if errors else "no answer"
+            raise SystemExit(f"Cannot reach the cloud broker {cfg.cloud.host}:{cfg.cloud.port} ({reason}). "
+                             "Check the internet and [cloud] in server/config.toml.")
+        say(f"  ok   cloud broker {cfg.cloud.host}:{cfg.cloud.port} (TLS), subscribed to {broker.BRIDGE_TOPIC}")
+        run = start_run(folder, "cloud", pf, cfg)
+        banner("CLOUD TEST: switch a banned device ON next to the unit and leave it on", "on")
+        say(f"Waiting for {alerts} alerts to come back from the cloud. Ctrl+C stops early.")
+        t0 = hub.clock_ms()
+        rows: list[dict] = []
+        shown = 0
+        try:
+            while len(rows) < alerts:
+                time.sleep(0.5)
+                _, dets, _ = hub.snapshot()
+                with lock:
+                    seen = dict(back)
+                rows = cloud_rows([d for d in dets if d.rx >= t0], seen, hub.clock_ms())
+                if len(rows) != shown:
+                    shown = len(rows)
+                    r = rows[-1]
+                    got = f"back in {r['cloud_back_s']:.2f} s" if r["received"] else "MISSING"
+                    say(f"  alert {shown}/{alerts}: {r['type']} {r['addr']} {got}")
+                if not rows and hub.clock_ms() - t0 > CLOUD_MAX_WAIT_S * 1000:
+                    say("  No alert in 10 minutes: is a banned device on and near the unit?")
+                    break
+        except KeyboardInterrupt:
+            pass
+        for i, r in enumerate(rows[:alerts], 1):
+            testreport.append(folder, "cloud", {"run": run, "alert": i, **r})
+        received = sum(1 for r in rows[:alerts] if r["received"])
+        banner(f"DONE: {received} of {min(len(rows), alerts)} alerts came back from the cloud.", "done")
+        return testreport.write_report(folder)
+    finally:
+        monitor.close(client)
 
 
 # --- whitelist ---------------------------------------------------------------

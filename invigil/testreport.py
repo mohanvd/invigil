@@ -29,6 +29,7 @@ FILES = {
     "range": "range.csv",
     "falsealarm": "falsealarm.csv",
     "falsealarm_alerts": "falsealarm_alerts.csv",
+    "cloud": "cloud.csv",
 }
 COLUMNS = {
     "runs": ["run", "test", "started", "fw", "clock_offset_ms", "min_rssi", "whitelisted"],
@@ -45,7 +46,15 @@ COLUMNS = {
         "ble_readings", "devices_heard", "offline_s", "stopped_early",
     ],
     "falsealarm_alerts": ["run", "time", "elapsed_s", "addr", "type", "type_conf", "band", "rssi"],
+    "cloud": ["run", "alert", "node", "addr", "type", "band", "received", "local_s", "cloud_back_s",
+              "unit_to_cloud_s"],
 }
+# The cloud.csv columns that are times, in report order, with how the report names them.
+CLOUD_TIMES = (
+    ("local_s", "Unit to laptop (local broker)"),
+    ("cloud_back_s", "Laptop to the cloud broker and back"),
+    ("unit_to_cloud_s", "Unit to the copy back from the cloud"),
+)
 
 # The response.csv columns that are times, in report order, with how the report names them.
 RESPONSE_TIMES = (
@@ -180,6 +189,15 @@ def falsealarm_summary(runs: list[dict]) -> dict:
 
 
 # --- design requirement status -------------------------------------------------
+
+
+def cloud_summary(rows: list[dict]) -> dict:
+    """How many alerts came back from the cloud, and the times of those that did."""
+    return {
+        "alerts": len(rows),
+        "received": sum(1 for r in rows if yes(r.get("received"))),
+        "times": {key: stats([num(r.get(key)) for r in rows]) for key, _ in CLOUD_TIMES},
+    }
 
 
 def dr1_status(s: dict) -> str:
@@ -319,6 +337,31 @@ def write_report(folder: Path) -> Path:
                     f"{a['rssi']} dBm |"
                 )
             lines.append("")
+
+    cloud = read(folder, "cloud")
+    if cloud:
+        s = cloud_summary(cloud)
+        lines += [
+            "## Alerts to the cloud",
+            "",
+            f"Alerts published on the laptop: {s['alerts']}. Came back from the cloud broker: "
+            f"{s['received']} of {s['alerts']}.",
+            "",
+            "| Time | Alerts | Median | p95 | Max |",
+            "| --- | --- | --- | --- | --- |",
+        ]
+        for key, label in CLOUD_TIMES:
+            t = s["times"][key]
+            if t is None:
+                lines.append(f"| {label} | 0 | | | |")
+            else:
+                lines.append(f"| {label} | {t['n']} | {s2(t['median'])} | {s2(t['p95'])} | {s2(t['max'])} |")
+        lines += [
+            "",
+            "The broker's own arrival time cannot be seen from the laptop, so the time to reach it is at "
+            "most the time back.",
+            "",
+        ]
 
     path = folder / "report.md"
     path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")

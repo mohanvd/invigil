@@ -172,6 +172,26 @@ The two modes:
 - **Watch mode.** The unit sits on the invigilator's desk. The dashboard lists every banned device it hears in the hall, with its type.
 - **Search mode.** The invigilator carries the unit along the rows. When a banned device is within 1 m, the Live page shows a large `NEAR: <type>` banner. The closest seat is the one to check.
 
+### Cloud bridge (optional)
+
+The alerts can also go to a hosted MQTT broker, so they reach the cloud. Mosquitto on the laptop forwards one topic, `invigil/node/+/detection` (hashed addresses, type, band and median RSSI; never raw readings), over TLS. Nothing comes back in, and the unit still talks only to the laptop. If the internet drops, only the bridge stops: the unit, the local broker, the detector and the dashboard keep working, and the bridge reconnects by itself.
+
+1. Make a free [EMQX Serverless](https://www.emqx.com/en/cloud/serverless-mqtt) deployment and add one username and password in its console. It accepts MQTT over TLS on port 8883 only.
+2. Put them in `server/config.toml` (gitignored, never commit it):
+
+   ```toml
+   [cloud]
+   host = "<your deployment>.emqxsl.com"
+   port = 8883
+   username = "..."
+   password = "..."
+   cafile = ""   # empty: certifi's CA bundle; or the CA file from the console
+   ```
+
+3. Run `python -m invigil start`. It prints `Cloud bridge on`, and Mosquitto runs with `.invigil/mosquitto-run.conf` (gitignored, it holds the password): `server/mosquitto.conf` plus the bridge. With `host` empty, nothing leaves the laptop.
+
+To measure how long an alert takes to reach the cloud, run `python -m invigil test cloud` on the real unit with a banned device switched on. The test subscribes to the cloud broker too and, for each alert, records the time from the laptop to the cloud broker and back; the time to reach the broker is at most that. Results go to `docs/results/<date>-live-tests/cloud.csv` and `report.md`.
+
 ## What the logger writes
 
 Each session folder holds three CSV files, one per message type:

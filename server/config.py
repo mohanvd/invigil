@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import re
 import tomllib
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 DEFAULT_PATH = Path(__file__).with_name("config.toml")
@@ -22,6 +22,22 @@ DEFAULT_MIN_RSSI = -85
 
 
 @dataclass
+class Cloud:
+    """A hosted MQTT broker that receives the alerts through a Mosquitto bridge.
+    Empty host: no bridge, nothing leaves the laptop."""
+    host: str = ""
+    port: int = 8883
+    username: str = ""
+    password: str = ""
+    # CA bundle for the broker's TLS certificate. Empty: certifi's bundle.
+    cafile: str = ""
+
+    @property
+    def enabled(self) -> bool:
+        return bool(self.host)
+
+
+@dataclass
 class Config:
     host: str = "localhost"
     port: int = 1883
@@ -31,6 +47,7 @@ class Config:
     # Hashed addresses of devices permitted in the hall, such as the invigilator's phone.
     allowed: tuple[str, ...] = ()
     min_rssi: int = DEFAULT_MIN_RSSI
+    cloud: Cloud = field(default_factory=Cloud)
     loaded_from: Path | None = None
 
 
@@ -45,6 +62,7 @@ def load_config(path: Path | None = None) -> Config:
     mqtt = data.get("mqtt", {})
     privacy = data.get("privacy", {})
     whitelist = data.get("whitelist", {})
+    cloud = data.get("cloud", {})
     allowed = tuple(whitelist.get("allowed", []))
     bad = [a for a in allowed if not isinstance(a, str) or not HASH_RE.fullmatch(a)]
     if bad:
@@ -57,5 +75,12 @@ def load_config(path: Path | None = None) -> Config:
         hash_salt=privacy.get("hash_salt", ""),
         allowed=allowed,
         min_rssi=int(data.get("detector", {}).get("min_rssi", DEFAULT_MIN_RSSI)),
+        cloud=Cloud(
+            host=cloud.get("host", ""),
+            port=int(cloud.get("port", Cloud.port)),
+            username=cloud.get("username", ""),
+            password=cloud.get("password", ""),
+            cafile=cloud.get("cafile", ""),
+        ),
         loaded_from=Path(path),
     )

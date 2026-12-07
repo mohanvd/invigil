@@ -9,9 +9,15 @@ import subprocess
 import sys
 from pathlib import Path
 
-from invigil import ROOT
+from invigil import ROOT, STATE_DIR
 
 CONF = ROOT / "server" / "mosquitto.conf"
+# The config Mosquitto runs with when the cloud bridge is on: server/mosquitto.conf
+# plus the bridge. It holds the cloud password, so it lives in the gitignored .invigil/.
+RUN_CONF = STATE_DIR / "mosquitto-run.conf"
+# The only topic that leaves the laptop: the alerts (docs/contract.md, Detections).
+BRIDGE_TOPIC = "invigil/node/+/detection"
+BRIDGE_NAME = "invigil-cloud"
 PASSWD = ROOT / "server" / "mosquitto.passwd"
 MQTT_PORT = 1883
 # The WebSockets listener in server/mosquitto.conf, for the dashboard.
@@ -80,6 +86,53 @@ def busy_port_help(ports: list[int], state: str | None) -> str:
     return PORT_BUSY_HELP.format(port=port)
 
 
-def mosquitto_cmd(exe: Path) -> list[str]:
+def mosquitto_cmd(exe: Path, conf: Path = CONF) -> list[str]:
     # No -v: verbose mode logs every publish and the log file would grow fast.
-    return [str(exe), "-c", str(CONF.relative_to(ROOT))]
+    return [str(exe), "-c", str(conf.relative_to(ROOT))]
+
+
+def ca_file(cloud) -> str | None:
+    """The CA bundle for the cloud broker's TLS certificate, or None if there is none."""
+    if cloud.cafile:
+        return cloud.cafile if Path(cloud.cafile).is_file() else None
+    try:
+        import certifi
+    except ImportError:
+        return None
+    return certifi.where()
+
+
+def bridge_conf(cloud, cafile: str) -> str:
+    """The Mosquitto bridge section: alerts out to the cloud broker over TLS, nothing in.
+
+    QoS 1 on the bridge; the detector repeats an alert every second while the
+    device is there, so the cloud gets the latest one when the link comes back.
+    If the internet drops, only the bridge stops: the unit, the local broker, the
+    detector and the dashboard keep working.
+    """
+    return "\n".join([
+        "",
+        "# Cloud bridge, written by invigil start from server/config.toml [cloud].",
+        f"connection {BRIDGE_NAME}",
+        f"address {cloud.host}:{cloud.port}",
+        "remote_clientid invigil-bridge",
+        f"remote_username {cloud.username}",
+        f"remote_password {cloud.password}",
+        f"bridge_cafile {cafile}",
+        "bridge_insecure false",
+        "bridge_protocol_version mqttv311",
+        "try_private false",
+        "notifications false",
+        "cleansession false",
+        "restart_timeout 5 30",
+        "start_type automatic",
+        f"topic {BRIDGE_TOPIC} out 1",
+        "",
+    ])
+
+
+def write_run_conf(cloud, cafile: str, path: Path = RUN_CONF) -> Path:
+    """server/mosquitto.conf plus the bridge, written where git never sees it."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(CONF.read_text(encoding="utf-8").rstrip() + "\n" + bridge_conf(cloud, cafile), encoding="utf-8")
+    return path
