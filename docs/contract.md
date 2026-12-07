@@ -59,6 +59,8 @@ The topic keeps the `{node_id}` level so more units can be added in Phase 2 with
 
 The unit publishes over plain MQTT on port 1883. The dashboard runs in a browser, which cannot open a plain MQTT socket, so it subscribes to `invigil/node/+/+` over WebSockets on port 9001 (see `server/mosquitto.conf`). Topics and payloads are the same on both.
 
+If a cloud broker is set in `server/config.toml` (`[cloud]`), Mosquitto on the laptop forwards the `detection` topic, and only that topic, to it over TLS, unchanged ([Cloud bridge](setup.md#cloud-bridge-optional)).
+
 The unit learns the broker's address from a UDP beacon the launcher broadcasts on port 18830. It is not an MQTT message and carries no readings. See [Finding the broker](firmware.md#finding-the-broker).
 
 ## Detections

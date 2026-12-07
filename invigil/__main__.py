@@ -116,6 +116,14 @@ def preflight(cfg) -> list[str]:
         )
     if broker.find_mosquitto() is None:
         problems.append("Mosquitto is not installed: https://mosquitto.org/download/")
+    if cfg.cloud.enabled:
+        if not (cfg.cloud.username and cfg.cloud.password):
+            problems.append("server/config.toml [cloud] has a host but no username or password.")
+        if broker.ca_file(cfg.cloud) is None:
+            problems.append(
+                "server/config.toml [cloud]: no CA bundle for TLS. Set cafile to the broker's CA file,\n"
+                "or install certifi: pip install -r requirements.txt"
+            )
     return problems
 
 
@@ -161,7 +169,11 @@ def cmd_start(args) -> int:
 
     records = []
     try:
-        mq = procs.spawn("mosquitto", broker.mosquitto_cmd(broker.find_mosquitto()))
+        conf = broker.CONF
+        if cfg.cloud.enabled:
+            conf = broker.write_run_conf(cfg.cloud, broker.ca_file(cfg.cloud))
+            print(f"Cloud bridge on: alerts only ({broker.BRIDGE_TOPIC}) to {cfg.cloud.host}:{cfg.cloud.port} over TLS.")
+        mq = procs.spawn("mosquitto", broker.mosquitto_cmd(broker.find_mosquitto(), conf))
         records.append(mq)
         procs.save_run(records)
         if not wait_for_port(broker.MQTT_PORT, 10):
@@ -284,6 +296,8 @@ def cmd_test(args) -> int:
             livetest.run_range(hub, cfg, folder, args.name, tuple(args.distances), args.tries, args.seconds)
         elif args.which == "falsealarm":
             livetest.run_falsealarm(hub, cfg, folder, args.minutes)
+        elif args.which == "cloud":
+            livetest.run_cloud(hub, cfg, folder, args.alerts)
         elif args.which == "whitelist":
             if args.action == "list":
                 livetest.run_whitelist_list(hub)
@@ -366,7 +380,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("stop", help="stop what start started").set_defaults(func=cmd_stop)
     sub.add_parser("status", help="show the status screen").set_defaults(func=cmd_status)
 
-    p = sub.add_parser("test", help="guided live tests: response, range, falsealarm, whitelist")
+    p = sub.add_parser("test", help="guided live tests: response, range, falsealarm, cloud, whitelist")
     tsub = p.add_subparsers(dest="which", required=True)
     q = tsub.add_parser("response", help="DR1 and DR4: trials of switching a device on and off")
     q.add_argument("--trials", type=int, default=livetest.TRIALS)
@@ -377,6 +391,8 @@ def main(argv: list[str] | None = None) -> int:
     q.add_argument("--seconds", type=float, default=livetest.RANGE_TRY_S, help="length of one try")
     q = tsub.add_parser("falsealarm", help="DR5: count alerts with only allowed devices")
     q.add_argument("--minutes", type=float, default=livetest.FALSEALARM_MINUTES)
+    q = tsub.add_parser("cloud", help="time for an alert to reach the cloud broker and come back")
+    q.add_argument("--alerts", type=int, default=livetest.CLOUD_ALERTS)
     q = tsub.add_parser("whitelist", help="find a device's hash and put it in server/config.toml")
     q.add_argument("action", choices=("list", "learn", "add"))
     q.add_argument("hashes", nargs="*", help="for add: 12-char hashes")
