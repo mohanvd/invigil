@@ -9,6 +9,8 @@ Invigil finds hidden phones, Bluetooth earpieces and smartwatches in an exam hal
 
 *Every signal leaves a trace.*
 
+Test results: every calibration and test run, with its report, plots and summary data, is in [docs/results](docs/results/).
+
 [![CI](https://github.com/mohanvd/invigil/actions/workflows/ci.yml/badge.svg)](https://github.com/mohanvd/invigil/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
