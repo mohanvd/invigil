@@ -699,7 +699,7 @@ def run_whitelist_learn(hub: Hub, cfg: Config, label: str) -> list[str]:
     time.sleep(BASELINE_S + 2)
     t_on = hub.clock_ms()
     baseline = hub.addrs_since(t_on - BASELINE_S * 1000)
-    banner(f"switch the {label}'s Bluetooth ON and keep it within 1 m of the unit", "on")
+    banner(f"switch the {label}'s Bluetooth ON and keep it under 1 m from the unit", "on")
 
     def found():
         ble, _, _ = hub.snapshot()

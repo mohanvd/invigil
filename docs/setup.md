@@ -170,7 +170,7 @@ A whitelisted device is reported with type `allowed` and never raises an alert. 
 The two modes:
 
 - **Watch mode.** The unit sits on the invigilator's desk. The dashboard lists every banned device it hears in the hall, with its type.
-- **Search mode.** The invigilator carries the unit along the rows. When a banned device is within 1 m, the Live page shows a large `NEAR: <type>` banner. The closest seat is the one to check.
+- **Search mode.** The invigilator carries the unit along the rows. When a banned device is under 1 m from the unit, the Live page shows a large `NEAR: <type>` banner.
 
 ### Cloud bridge (optional)
 

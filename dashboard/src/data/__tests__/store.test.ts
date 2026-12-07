@@ -259,7 +259,7 @@ describe("selectors", () => {
     expect(store.getSnapshot().rejected.count).toBe(1)
   })
 
-  it("names banned devices within 1 m for the search banner, strongest first", () => {
+  it("names banned devices under 1 m for the search banner, strongest first", () => {
     const store = makeStore()
     store.detection(detection({ band: "near", rssi: -65 }), T0)
     store.detection(detection({ addr: "0123456789ab", type: "earpiece", band: "near", rssi: -55 }), T0)

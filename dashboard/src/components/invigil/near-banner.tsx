@@ -14,7 +14,7 @@ interface NearBannerProps {
 
 /**
  * Search mode: the invigilator carries the unit along the rows. When a banned
- * device is within 1 m, this names it in letters big enough to read at arm's
+ * device is under 1 m from the unit, this names it in letters big enough to read at arm's
  * length. With nothing near, it stays as a quiet line so the layout does not jump.
  */
 export function NearBanner({ devices, className }: NearBannerProps) {
@@ -28,7 +28,7 @@ export function NearBanner({ devices, className }: NearBannerProps) {
       >
         <SignalRings band={null} />
         <p className="text-[15px] text-muted-foreground">
-          <span className="label-caps text-foreground">Search mode</span> Nothing banned within 1 m of the unit.
+          <span className="label-caps text-foreground">Search mode</span> Nothing banned under 1 m from the unit.
         </p>
       </section>
     )
@@ -49,7 +49,7 @@ export function NearBanner({ devices, className }: NearBannerProps) {
           Near: {type}
         </p>
         <p className="flex flex-wrap items-baseline gap-x-3 text-[15px] text-foreground">
-          <span>Within 1 m of the unit. Check the closest seat.</span>
+          <span>Under 1 m from the unit.</span>
           {top.rssi === null ? null : <span className="data">{formatDbm(top.rssi)}</span>}
           <span className="data text-muted-foreground" title="Model confidence that the device is near">
             {formatPercent(top.bandConf)} sure
