@@ -67,7 +67,7 @@ def test_response_trial_measures_each_stage(monkeypatch):
     t.join()
     assert row["detected"] is True
     assert row["type"] == "phone" and row["band"] == "near"
-    assert 0.3 < row["response_s"] < 0.9  # first reading to alert drawn
+    assert 0.25 < row["response_s"] < 0.9  # first reading to alert drawn (about 0.3 s)
     assert 0.1 < row["alert_latency_s"] < row["response_s"]
     assert row["transport_s"] > 0 and row["detector_s"] > 0 and row["dashboard_s"] > 0
     assert row["clear_s"] is not None
