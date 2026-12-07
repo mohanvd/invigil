@@ -24,12 +24,12 @@ One sensor unit sits at the edge of a 6-seat mini exam hall. It is a Raspberry P
 The unit sends its readings over Wi-Fi with MQTT to a laptop. On the laptop, two models answer two questions about each device:
 
 1. **Device type:** phone, earpiece or smartwatch. Allowed devices (a proctor's phone) come from a whitelist of hashes.
-2. **Near or not near:** is the device within 1 m of the unit?
+2. **Near or not near:** is the device under 1 m from the unit?
 
 It is used in two ways:
 
 - **Watch mode.** The unit sits on the invigilator's desk and reports every banned device in the hall, with its type.
-- **Search mode.** The invigilator carries the unit along the rows. A `NEAR` alert (under 1 m) marks the seat.
+- **Search mode.** The invigilator carries the unit along the rows. A `NEAR` alert means a banned device is under 1 m from the unit.
 
 There is no finer distance than near or not near. Calibration showed that the signal strength from one unit cannot tell 1.5 m from 3.5 m indoors ([report](docs/results/2026-11-22-first-model/report.md)).
 

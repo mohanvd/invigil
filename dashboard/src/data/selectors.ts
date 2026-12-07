@@ -118,7 +118,7 @@ export interface NearDevice {
 }
 
 /**
- * Banned devices the model places within 1 m of the unit right now: detected
+ * Banned devices the model places under 1 m from the unit right now: detected
  * in the last NEAR_STALE_MS, not allowed, not on the dashboard's whitelist.
  * Strongest signal first, so the banner names the closest one.
  */

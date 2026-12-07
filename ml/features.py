@@ -54,7 +54,7 @@ KNOWN_MFR = {
 
 TYPES = ("phone", "earpiece", "smartwatch", "allowed")
 BANNED = ("phone", "earpiece", "smartwatch")
-# The distance model answers one question: is the device within 1 m of the unit?
+# The distance model answers one question: is the device under 1 m from the unit?
 # Calibration on 2026-11-22 showed that RSSI from one unit cannot tell 1.5 m from
 # 3.5 m indoors, so the old mid and far bands are merged into not_near.
 BANDS = ("near", "not_near")
