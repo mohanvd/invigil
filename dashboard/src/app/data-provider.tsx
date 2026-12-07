@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react"
 import type { ReactNode } from "react"
 
+import { startAcks, startPresence } from "@/data/ack"
 import { createDemoSource } from "@/data/demo-source"
 import { createLiveSource } from "@/data/live-source"
 import { createHallStore } from "@/data/store"
@@ -27,7 +28,15 @@ export function DataProvider({ children }: { children: ReactNode }) {
     store.reset()
     source.start(store)
     store.flush()
-    return () => source.stop()
+    // Live only: tell the live tests when alerts are on screen and that this page is open.
+    const publish = source.publish?.bind(source)
+    const stopAcks = publish ? startAcks(store, publish) : null
+    const stopPresence = publish ? startPresence(publish) : null
+    return () => {
+      stopAcks?.()
+      stopPresence?.()
+      source.stop()
+    }
   }, [store, source])
 
   const value = useMemo(() => ({ store, source }), [store, source])

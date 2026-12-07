@@ -1,0 +1,4 @@
+run,trial,detected,addr,type,type_conf,band,band_conf,rssi,response_s,transport_s,detector_s,dashboard_s,alert_latency_s,clear_s
+R1,1,no,,,,,,,,,,,,
+R1,2,yes,4a57a400de2d,phone,0.933,not_near,1.0,-84,13.113,11.755,1.114,0.243,1.38,
+R1,3,no,,,,,,,,,,,,

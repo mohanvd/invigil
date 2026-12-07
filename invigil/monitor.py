@@ -79,8 +79,10 @@ class UnitMonitor:
         return NodeView(node, age is not None and age <= ONLINE_S, status, age, rates)
 
 
-def connect(cfg: Config, on_message, name: str) -> tuple[mqtt.Client, threading.Event, list[str]]:
-    """Connect to the broker in the background and subscribe to every unit topic.
+def connect(
+    cfg: Config, on_message, name: str, topics: tuple[str, ...] = (contract.SUBSCRIPTION,)
+) -> tuple[mqtt.Client, threading.Event, list[str]]:
+    """Connect to the broker in the background and subscribe to topics (every unit topic by default).
 
     Returns the client, an event set once subscribed, and a list that gets the
     reason if the broker refuses the login.
@@ -92,7 +94,8 @@ def connect(cfg: Config, on_message, name: str) -> tuple[mqtt.Client, threading.
         if reason_code.is_failure:
             errors.append(str(reason_code))
             return
-        client.subscribe(contract.SUBSCRIPTION)
+        for t in topics:
+            client.subscribe(t)
         ready.set()
 
     client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id=f"invigil-{name}-{os.getpid()}")

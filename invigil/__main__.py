@@ -11,7 +11,7 @@ import webbrowser
 from datetime import datetime
 from pathlib import Path
 
-from invigil import ROOT, beacon, broker, calibrate, dashboard, monitor, ntp, procs
+from invigil import ROOT, beacon, broker, calibrate, dashboard, livetest, monitor, ntp, procs
 from server import contract
 from server.config import load_config
 from server.detector import models_present
@@ -273,6 +273,37 @@ def cmd_status(args) -> int:
     return show_status(args, procs.load_run(), live=False, wait_for_unit=False)
 
 
+def cmd_test(args) -> int:
+    cfg = load_config()
+    hub, client = livetest.make_hub(cfg)
+    folder = livetest.results_folder()
+    try:
+        if args.which == "response":
+            livetest.run_response(hub, cfg, folder, args.trials)
+        elif args.which == "range":
+            livetest.run_range(hub, cfg, folder, args.name, tuple(args.distances), args.tries, args.seconds)
+        elif args.which == "falsealarm":
+            livetest.run_falsealarm(hub, cfg, folder, args.minutes)
+        elif args.which == "whitelist":
+            if args.action == "list":
+                livetest.run_whitelist_list(hub)
+            elif args.action == "learn":
+                found = livetest.run_whitelist_learn(hub, cfg, args.label)
+                if args.save:
+                    print(f"Whitelist now: {livetest.add_to_whitelist(found)}")
+                    print(livetest.restart_detector())
+            else:
+                print(f"Whitelist now: {livetest.add_to_whitelist(args.hashes)}")
+                print(livetest.restart_detector())
+    except KeyboardInterrupt:
+        print("\nStopped.")
+        return 1
+    finally:
+        monitor.close(client)
+    print(f"Results: {folder}")
+    return 0
+
+
 def cmd_calibrate(args) -> int:
     try:
         return run_calibration(args)
@@ -334,6 +365,24 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser("stop", help="stop what start started").set_defaults(func=cmd_stop)
     sub.add_parser("status", help="show the status screen").set_defaults(func=cmd_status)
+
+    p = sub.add_parser("test", help="guided live tests: response, range, falsealarm, whitelist")
+    tsub = p.add_subparsers(dest="which", required=True)
+    q = tsub.add_parser("response", help="DR1 and DR4: trials of switching a device on and off")
+    q.add_argument("--trials", type=int, default=livetest.TRIALS)
+    q = tsub.add_parser("range", help="DR6: detection rate at set distances")
+    q.add_argument("--name", default="phone", help="device name for the report, for example phone")
+    q.add_argument("--distances", type=float, nargs="+", default=list(livetest.RANGE_DISTANCES))
+    q.add_argument("--tries", type=int, default=livetest.RANGE_TRIES)
+    q.add_argument("--seconds", type=float, default=livetest.RANGE_TRY_S, help="length of one try")
+    q = tsub.add_parser("falsealarm", help="DR5: count alerts with only allowed devices")
+    q.add_argument("--minutes", type=float, default=livetest.FALSEALARM_MINUTES)
+    q = tsub.add_parser("whitelist", help="find a device's hash and put it in server/config.toml")
+    q.add_argument("action", choices=("list", "learn", "add"))
+    q.add_argument("hashes", nargs="*", help="for add: 12-char hashes")
+    q.add_argument("--label", default="laptop", help="for learn: what the device is called")
+    q.add_argument("--save", action="store_true", help="for learn: add the hash and restart the detector")
+    p.set_defaults(func=cmd_test)
 
     p = sub.add_parser("calibrate", help="guided RSSI calibration from 0.5 to 3.5 m")
     p.add_argument("--type", choices=calibrate.TYPES)

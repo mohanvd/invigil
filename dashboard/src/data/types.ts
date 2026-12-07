@@ -46,6 +46,8 @@ export interface Alert {
   lastTs: number
   /** Unit to dashboard, for the detection that raised the alert. */
   latencyMs: number
+  /** When the dashboard received the latest detection for this device, ms since epoch. */
+  lastRxTs: number
   state: AlertState
 }
 
@@ -163,6 +165,8 @@ export interface DataSource {
   listSessions(): Promise<SessionSummary[] | null>
   /** null means no test run has been recorded. */
   loadResults(): Promise<ResultsReport | null>
+  /** Send a message to the broker. Only the live source has this. */
+  publish?(topic: string, payload: string): void
 }
 
 export type { Result }

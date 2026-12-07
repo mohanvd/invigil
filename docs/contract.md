@@ -94,3 +94,27 @@ Open questions:
 
 - With `addr` set to `null`, two spectrum-only devices of the same type cannot be told apart. Whether that matters depends on how an earpiece behaves while it streams audio on real hardware (see `docs/data-protocol.md`).
 - `min_rssi` is set from one empty-room baseline in the fab lab. Check it with a baseline in the real hall (design requirement 5).
+
+## Dashboard messages
+
+Published by the dashboard in the browser, not by a unit, under `invigil/dashboard/` so the logger and the unit contract never see them. The live tests (`invigil test`, `invigil/livetest.py`) read them to measure alert latency on the screen itself (design requirement 4).
+
+```
+invigil/dashboard/ack
+{ "ts": 1727340005000, "node": "N1", "addr": "a91f03c2d4e8", "rx_ts": 1727340005400, "shown_ts": 1727340005650 }
+
+invigil/dashboard/presence
+{ "ts": 1727340005000, "page": "live", "visible": true }
+```
+
+| Field | Meaning |
+| --- | --- |
+| `ack.ts` | The `ts` of the detection that is now on screen, on the unit's clock. |
+| `ack.node`, `ack.addr` | The detection's node and hashed address. |
+| `ack.rx_ts` | When the browser received that detection, ms since epoch on the laptop clock. |
+| `ack.shown_ts` | When the browser had drawn it (the next animation frame after the snapshot), same clock. |
+| `presence.ts` | When it was sent, every 2 s while the Live source is connected. |
+| `presence.page` | The page shown: `live`, `sessions`, `results`, `unit` or `settings`. |
+| `presence.visible` | `false` when the tab is in the background. A hidden tab can delay drawing, so tests need `true`. |
+
+An ack is sent for every detection of a device that raises an alert, not only the first, so a device that is still there is acknowledged again at each decision. Allowed devices raise no alert and get no ack. Both clocks are the laptop's, so `shown_ts - ts` needs the NTP offset of the laptop correction (`invigil/ntp.py`).
