@@ -1,0 +1,20 @@
+{
+  "seed": 0,
+  "bootstrap_draws": 2000,
+  "positive_class": "near",
+  "features": [
+    "rssi_mean",
+    "rssi_median",
+    "rssi_std",
+    "rssi_min",
+    "rssi_max"
+  ],
+  "algorithms": {
+    "threshold": "near when the window's median RSSI >= t; t is the midpoint between two neighbouring training values that gives the highest balanced accuracy on the training windows",
+    "logistic": "StandardScaler + LogisticRegression(C=1.0, class_weight='balanced', max_iter=1000), the 5 band features",
+    "tree": "DecisionTreeClassifier(max_depth=8, min_samples_leaf=3, class_weight='balanced', random_state=0), the 5 band features",
+    "forest": "ml.train.make_model(): RandomForestClassifier(n_estimators=200, max_depth=8, min_samples_leaf=3, class_weight='balanced', random_state=0), the 5 band features (the model in use)"
+  },
+  "folds": "ml.train.folds: GroupKFold(n_splits=5) over the session name",
+  "unseen_device": "leave one device out over the 4 devices"
+}

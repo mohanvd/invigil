@@ -1,0 +1,9 @@
+validation,algorithm,tp,fn,fp,tn,balanced,f1,precision,recall,specificity,accuracy,balanced_lo,f1_lo,precision_lo,recall_lo,specificity_lo,balanced_hi,f1_hi,precision_hi,recall_hi,specificity_hi
+unseen sessions (5 grouped folds),RSSI threshold,199,21,91,945,0.9084,0.7804,0.6862,0.9045,0.9122,0.9108,0.7724,0.3390,0.2193,0.6182,0.7957,0.9932,0.9621,0.9706,1.0000,0.9925
+unseen sessions (5 grouped folds),Logistic regression,179,41,87,949,0.8648,0.7366,0.6729,0.8136,0.9160,0.8981,0.7337,0.2924,0.1960,0.5636,0.7994,0.9789,0.9314,0.9755,1.0000,0.9946
+unseen sessions (5 grouped folds),Decision tree,90,130,63,973,0.6741,0.4826,0.5882,0.4091,0.9392,0.8463,0.5736,0.1760,0.1474,0.2000,0.8416,0.7510,0.6387,0.9820,0.5443,0.9988
+unseen sessions (5 grouped folds),Random forest (in use),167,53,77,959,0.8424,0.7198,0.6844,0.7591,0.9257,0.8965,0.7036,0.2683,0.1806,0.4727,0.8135,0.9539,0.9091,0.9890,0.9446,0.9988
+unseen device (leave one device out),RSSI threshold,199,21,74,962,0.9166,0.8073,0.7289,0.9045,0.9286,0.9244,0.7792,0.3602,0.2316,0.6182,0.8178,0.9956,0.9756,0.9799,1.0000,0.9952
+unseen device (leave one device out),Logistic regression,183,37,70,966,0.8821,0.7738,0.7233,0.8318,0.9324,0.9148,0.7684,0.3444,0.2328,0.6364,0.8221,0.9887,0.9569,0.9954,1.0000,0.9990
+unseen device (leave one device out),Decision tree,138,82,37,999,0.7958,0.6987,0.7886,0.6273,0.9643,0.9053,0.6862,0.3506,0.2714,0.3853,0.8994,0.9396,0.8759,1.0000,0.9455,1.0000
+unseen device (leave one device out),Random forest (in use),165,55,63,973,0.8446,0.7366,0.7237,0.7500,0.9392,0.9061,0.7233,0.2901,0.2014,0.5091,0.8302,0.9524,0.9167,1.0000,1.0000,1.0000
