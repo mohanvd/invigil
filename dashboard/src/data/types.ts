@@ -135,6 +135,14 @@ export interface RssiByDistancePoint {
   rssi: number
 }
 
+/** Alerts sent through the cloud bridge and seen coming back (invigil test cloud). */
+export interface CloudResult {
+  alerts: number
+  received: number
+  medianBackS: number | null
+  p95BackS: number | null
+}
+
 export interface ResultsReport {
   name: string
   /** True when the figures are made-up samples that show the layout, not a test run. */
@@ -144,6 +152,8 @@ export interface ResultsReport {
   typeMatrix: ConfusionMatrix<DeviceType>
   bandMatrix: ConfusionMatrix<Band>
   rssiByDistance: RssiByDistancePoint[]
+  /** Only in measured reports, once invigil test cloud has run. */
+  cloud?: CloudResult | null
 }
 
 /** What a source pushes into the dashboard. */

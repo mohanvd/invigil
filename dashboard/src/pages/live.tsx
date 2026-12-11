@@ -1,10 +1,10 @@
-import { BellOffIcon, MapPinOffIcon, WavesIcon } from "lucide-react"
+import { AudioWaveformIcon, BellOffIcon, MapPinOffIcon, WavesIcon } from "lucide-react"
 import { useMemo, useState } from "react"
 
 import { useData, useHall, useNow } from "@/app/data"
 import { useSettings } from "@/app/settings"
 import { BAND_LABEL, BAND_RANGE, DEVICE_LABEL } from "@/components/invigil/bands"
-import { RssiTimeChart } from "@/components/invigil/charts"
+import { RssiTimeChart, SpectrumChart } from "@/components/invigil/charts"
 import { DetectionAlert } from "@/components/invigil/detection-alert"
 import { EmptyState } from "@/components/invigil/empty-state"
 import { HallMap } from "@/components/invigil/hall-map"
@@ -260,6 +260,20 @@ export function LivePage() {
               </EmptyState>
             ) : (
               <RssiTimeChart readings={readings} from={now - RSSI_WINDOW_MS} to={now} />
+            )}
+          </Panel>
+
+          <Panel
+            className="col-span-12"
+            title="2.4 GHz spectrum"
+            description="Carrier hits on each of the 126 channels in the last scan. Bluetooth audio shows as scattered hits, Wi-Fi as blocks."
+          >
+            {hall.spectrum ? (
+              <SpectrumChart spectrum={hall.spectrum} />
+            ) : (
+              <EmptyState icon={<AudioWaveformIcon />} title="No spectrum scan yet">
+                The channel scanner's hits are drawn here as soon as the unit sends its first sweep.
+              </EmptyState>
             )}
           </Panel>
         </>

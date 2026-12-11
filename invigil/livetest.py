@@ -30,6 +30,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import socket
 import ssl
 import statistics
 import sys
@@ -562,17 +563,105 @@ def connect_cloud(cloud, on_message) -> tuple[mqtt.Client, threading.Event, list
     return client, ready, errors
 
 
+def probe_cloud(cloud, timeout: float = 8.0) -> str:
+    """Why the cloud broker cannot be reached, in words: the name, the port or TLS.
+
+    paho reports a failed TLS handshake only in its log, so this opens the
+    connection once more by hand to say what went wrong.
+    """
+    try:
+        sock = socket.create_connection((cloud.host, cloud.port), timeout=timeout)
+    except socket.gaierror:
+        return f"the name {cloud.host} was not found; check host in [cloud] and the internet"
+    except OSError as e:
+        return f"no connection to port {cloud.port} ({e.strerror or e}); check port in [cloud], or a firewall"
+    ctx = ssl.create_default_context(cafile=broker.ca_file(cloud))
+    try:
+        with ctx.wrap_socket(sock, server_hostname=cloud.host):
+            return "TLS works, so the broker refused the login; check username and password in [cloud]"
+    except ssl.SSLCertVerificationError as e:
+        return f"the broker's TLS certificate was not trusted ({e.verify_message}); set cafile in [cloud]"
+    except (ssl.SSLError, OSError) as e:
+        return f"TLS failed ({e})"
+    finally:
+        sock.close()
+
+
+# The address of the cloud check's message: not a real device, and of type allowed,
+# so the dashboard raises no alert for it.
+CHECK_ADDR = "000000000000"
+
+
+def check_payload(ts: int, node: str = "N1") -> dict:
+    return {"ts": ts, "node": node, "addr": CHECK_ADDR, "type": "allowed", "type_conf": 1.0,
+            "band": "not_near", "band_conf": 1.0, "rssi": -100}
+
+
+def run_cloud_check(local, cfg: Config, tries: int = 3, timeout_s: float = 10.0) -> bool:
+    """Is the cloud bridge working? Needs no unit: publishes a check message on the
+    laptop's broker and waits for it to come back from the cloud broker."""
+    if not cfg.cloud.enabled:
+        raise SystemExit("No cloud broker in server/config.toml [cloud]. See docs/setup.md (Cloud bridge).")
+    back: dict[int, float] = {}
+    got = threading.Event()
+
+    def on_cloud(topic: str, raw: bytes) -> None:
+        try:
+            p = json.loads(raw)
+        except ValueError:
+            return
+        if isinstance(p, dict) and p.get("addr") == CHECK_ADDR and isinstance(p.get("ts"), int):
+            back.setdefault(p["ts"], time.time() * 1000)
+            got.set()
+
+    client, ready, errors = connect_cloud(cfg.cloud, on_cloud)
+    try:
+        if not ready.wait(15):
+            reason = (f"the broker refused the login ({errors[0]}); check username and password in [cloud]"
+                      if errors else probe_cloud(cfg.cloud))
+            say(f"  FAIL cloud broker {cfg.cloud.host}:{cfg.cloud.port}: {reason}")
+            return False
+        say(f"  ok   cloud broker {cfg.cloud.host}:{cfg.cloud.port} (TLS), subscribed to {broker.BRIDGE_TOPIC}")
+        ok = 0
+        for i in range(1, tries + 1):
+            got.clear()
+            ts = int(time.time() * 1000)
+            local.publish(contract.topic("N1", "detection"), contract.encode(check_payload(ts)), qos=1)
+            if got.wait(timeout_s) and ts in back:
+                ok += 1
+                say(f"  ok   check {i}: back from the cloud in {(back[ts] - ts) / 1000:.2f} s")
+            else:
+                say(f"  FAIL check {i}: not back from the cloud in {timeout_s:.0f} s")
+            time.sleep(0.5)
+        if ok == tries:
+            banner(f"CLOUD BRIDGE WORKS: {ok} of {tries} checks came back.", "done")
+        else:
+            say("The cloud broker answers, but the bridge did not deliver every check. Was invigil start run")
+            say("after [cloud] was filled in? It must print 'Cloud bridge on'. Its log is .invigil/logs/mosquitto.log.")
+        return ok == tries
+    finally:
+        monitor.close(client)
+
+
 def cloud_rows(local: list[Detection], back: dict, now_ms: float, missing_ms: float = CLOUD_MISSING_S * 1000) -> list[dict]:
     """One row per alert the laptop published (allowed devices raise none): when it
     reached the laptop and when it came back from the cloud. back maps (node, addr,
     ts) to the arrival time of the cloud's copy. An alert still in flight is left out
     until it comes back or is missing_ms old. All times are on the corrected clock."""
     rows = []
-    for d in local:
+    seen: set[tuple] = set()
+    for d in sorted(local, key=lambda d: d.rx):
         p = d.p
         if p["type"] == "allowed":
             continue
-        rx = back.get((p["node"], p["addr"], p["ts"]))
+        key = (p["node"], p["addr"], p["ts"])
+        # The detector repeats a device every second from its newest reading, so one
+        # reading can be in several alerts. Only the first is timed: the cloud's first
+        # copy of that reading is the copy of the first alert.
+        if key in seen:
+            continue
+        seen.add(key)
+        rx = back.get(key)
         if rx is None and now_ms - d.rx < missing_ms:
             continue
         rows.append({
@@ -605,9 +694,8 @@ def run_cloud(hub: Hub, cfg: Config, folder: Path, alerts: int = CLOUD_ALERTS) -
     client, ready, errors = connect_cloud(cfg.cloud, on_cloud)
     try:
         if not ready.wait(15):
-            reason = errors[0] if errors else "no answer"
-            raise SystemExit(f"Cannot reach the cloud broker {cfg.cloud.host}:{cfg.cloud.port} ({reason}). "
-                             "Check the internet and [cloud] in server/config.toml.")
+            reason = errors[0] if errors else probe_cloud(cfg.cloud)
+            raise SystemExit(f"Cannot reach the cloud broker {cfg.cloud.host}:{cfg.cloud.port}: {reason}.")
         say(f"  ok   cloud broker {cfg.cloud.host}:{cfg.cloud.port} (TLS), subscribed to {broker.BRIDGE_TOPIC}")
         run = start_run(folder, "cloud", pf, cfg)
         banner("CLOUD TEST: switch a banned device ON next to the unit and leave it on", "on")
@@ -622,9 +710,8 @@ def run_cloud(hub: Hub, cfg: Config, folder: Path, alerts: int = CLOUD_ALERTS) -
                 with lock:
                     seen = dict(back)
                 rows = cloud_rows([d for d in dets if d.rx >= t0], seen, hub.clock_ms())
-                if len(rows) != shown:
-                    shown = len(rows)
-                    r = rows[-1]
+                for r in rows[shown:alerts]:
+                    shown += 1
                     got = f"back in {r['cloud_back_s']:.2f} s" if r["received"] else "MISSING"
                     say(f"  alert {shown}/{alerts}: {r['type']} {r['addr']} {got}")
                 if not rows and hub.clock_ms() - t0 > CLOUD_MAX_WAIT_S * 1000:

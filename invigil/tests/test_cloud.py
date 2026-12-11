@@ -1,6 +1,7 @@
 """The cloud bridge and the cloud latency test, without a network."""
 
 from invigil import broker, livetest, testreport
+from server import contract
 from server.config import Cloud, load_config
 
 CLOUD = Cloud(host="example.emqxsl.com", port=8883, username="u", password="p")
@@ -55,3 +56,28 @@ def test_report_has_a_cloud_section(tmp_path):
         })
     text = testreport.write_report(tmp_path).read_text(encoding="utf-8")
     assert "## Alerts to the cloud" in text and "2 of 3" in text
+
+
+def test_cloud_check_message_follows_the_contract_and_raises_no_alert():
+    p = livetest.check_payload(1_800_000_000_000)
+    assert contract.validate("detection", p, "N1")["type"] == "allowed"
+    assert p["addr"] == livetest.CHECK_ADDR
+
+
+def test_probe_says_when_the_cloud_host_is_not_found():
+    reason = livetest.probe_cloud(Cloud(host="nonexistent.invalid", port=8883, username="u", password="p"), timeout=2)
+    assert "not found" in reason
+
+
+def test_probe_says_when_nothing_listens_on_the_port():
+    reason = livetest.probe_cloud(Cloud(host="127.0.0.1", port=1, username="u", password="p"), timeout=2)
+    assert "no connection to port 1" in reason
+
+
+def test_cloud_rows_time_each_reading_once_when_the_detector_repeats_it():
+    # The detector repeats the newest reading (ts 1_000) in later alerts; only the first is timed.
+    local = [alert(1_300, 1_000), alert(2_300, 1_000), alert(3_300, 3_000)]
+    back = {("N1", "a91f03c2d4e8", 1_000): 1_350, ("N1", "a91f03c2d4e8", 3_000): 3_340}
+    rows = livetest.cloud_rows(local, back, now_ms=5_000)
+    assert [r["cloud_back_s"] for r in rows] == [0.05, 0.04]
+    assert all(r["unit_to_cloud_s"] >= r["local_s"] for r in rows)

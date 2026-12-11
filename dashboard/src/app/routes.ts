@@ -4,6 +4,7 @@ export const PAGES = [
   { id: "live", title: "Live" },
   { id: "sessions", title: "Sessions" },
   { id: "results", title: "Results" },
+  { id: "how", title: "How it works" },
   { id: "unit", title: "Unit" },
   { id: "settings", title: "Settings" },
 ] as const

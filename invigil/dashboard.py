@@ -20,6 +20,8 @@ DASHBOARD = ROOT / "dashboard"
 DIST = DASHBOARD / "dist"
 PORT = 8080
 SOURCES = ("src", "public", "index.html", "package.json", "pnpm-lock.yaml", "vite.config.ts", "tsconfig.app.json")
+# Files outside dashboard/ that the build bundles: the How it works text.
+EXTRA_SOURCES = (ROOT / "docs" / "site-text.md",)
 
 
 def newest_source(base: Path = DASHBOARD) -> float:
@@ -32,6 +34,10 @@ def newest_source(base: Path = DASHBOARD) -> float:
                     newest = max(newest, f.stat().st_mtime)
         elif path.exists():
             newest = max(newest, path.stat().st_mtime)
+    if base == DASHBOARD:
+        for path in EXTRA_SOURCES:
+            if path.exists():
+                newest = max(newest, path.stat().st_mtime)
     return newest
 
 
@@ -78,3 +84,54 @@ def live_url(port: int, broker_url: str, username: str) -> str:
     """
     query = urlencode({"source": "live", "broker": broker_url, "user": username})
     return f"http://127.0.0.1:{port}/?{query}#/live"
+
+
+def demo_url(port: int, page: str = "live") -> str:
+    """The page that opens the dashboard with Demo data, generated in the browser."""
+    return f"http://127.0.0.1:{port}/?{urlencode({'source': 'demo'})}#/{page}"
+
+
+BROWSERS = (
+    ("ProgramFiles(x86)", "Microsoft/Edge/Application/msedge.exe"),
+    ("ProgramFiles", "Microsoft/Edge/Application/msedge.exe"),
+    ("ProgramFiles", "Google/Chrome/Application/chrome.exe"),
+    ("ProgramFiles(x86)", "Google/Chrome/Application/chrome.exe"),
+    ("LOCALAPPDATA", "Google/Chrome/Application/chrome.exe"),
+)
+
+
+def find_browser() -> Path | None:
+    """Edge or Chrome on Windows, or chrome / chromium on the PATH elsewhere."""
+    for var, rel in BROWSERS:
+        base = os.environ.get(var)
+        if base and (Path(base) / rel).is_file():
+            return Path(base) / rel
+    for name in ("msedge", "google-chrome", "chrome", "chromium", "chromium-browser"):
+        found = shutil.which(name)
+        if found:
+            return Path(found)
+    return None
+
+
+def fullscreen_cmd(browser: Path, url: str, profile: Path) -> list[str]:
+    """A new browser window, full screen, for the projector. F11 leaves full screen.
+
+    Its own profile makes the flags work even when the browser is already open,
+    and keeps the projector window apart from the user's own tabs.
+    """
+    return [str(browser), f"--user-data-dir={profile}", "--no-first-run", "--start-fullscreen", "--new-window", url]
+
+
+def open_fullscreen(url: str, profile: Path) -> str:
+    """Open url full screen if Edge or Chrome is found, else in the default browser."""
+    import webbrowser
+
+    browser = find_browser()
+    if browser is not None:
+        try:
+            subprocess.Popen(fullscreen_cmd(browser, url, profile), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            return f"Opened full screen in {browser.stem}. F11 leaves full screen."
+        except OSError:
+            pass
+    webbrowser.open(url)
+    return "Opened in the default browser. Press F11 for full screen."
