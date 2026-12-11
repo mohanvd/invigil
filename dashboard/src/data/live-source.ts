@@ -1,6 +1,7 @@
 import type { MqttClient } from "mqtt"
 
 import { SUBSCRIPTION } from "./contract"
+import { measuredResults } from "./measured"
 import type { DataSink, DataSource } from "./types"
 
 export interface LiveOptions {
@@ -81,8 +82,9 @@ export function createLiveSource(options: LiveOptions): DataSource {
       return Promise.resolve(null)
     },
 
+    // The measured results from docs/results, bundled at build time.
     loadResults() {
-      return Promise.resolve(null)
+      return Promise.resolve(measuredResults())
     },
 
     publish(topicName, payload) {

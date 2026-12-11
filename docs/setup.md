@@ -97,6 +97,11 @@ python -m invigil start
 | `start` | Starts Mosquitto with `server/mosquitto.conf`, the broker beacon (one UDP broadcast a second on port 18830, so the unit finds the laptop), the logger (session `live-<time>`, or `--session NAME`), the detector (if `ml/models/` has trained models) and the dashboard on `http://127.0.0.1:8080`. Waits for the unit's first status message, opens the dashboard in Live mode, then shows the status screen |
 | `stop` | Stops only the processes `start` started |
 | `status` | Listens for 12 s, then prints the status screen once. Starts nothing |
+| `start --fake` | The same, with a fake unit (`server/fake_publisher.py`) instead of the real one, to rehearse with no hardware. Its readings are made up. Switch the real unit off first. `--fullscreen` opens the dashboard full screen |
+| `demo` | The dashboard full screen for a projector, with Demo data made in the browser. Starts only the dashboard server. `--page results` or `--page how` opens another page |
+| `demo --fake` | `start --fake --fullscreen`: everything, with a fake unit, in Live mode |
+| `results` | Brings the newest numbers in `docs/results` to the dashboard's Results page. `start` and `demo` run it before the build |
+| `test` | Guided live tests (`response`, `range`, `falsealarm`, `cloud`, `whitelist`), see below |
 | `calibrate` | Guided calibration run, see below |
 | `shortcut` | Puts an Invigil shortcut on the Windows desktop that runs `invigil start` |
 
@@ -189,6 +194,16 @@ The alerts can also go to a hosted MQTT broker, so they reach the cloud. Mosquit
    ```
 
 3. Run `python -m invigil start`. It prints `Cloud bridge on`, and Mosquitto runs with `.invigil/mosquitto-run.conf` (gitignored, it holds the password): `server/mosquitto.conf` plus the bridge. With `host` empty, nothing leaves the laptop.
+
+The bridge was checked on 2026-12-11 against a stand-in TLS broker (Mosquitto 2.0 with its own CA): only `invigil/node/+/detection` reached it, nothing published on it came back in, a wrong certificate or password was refused, alerts published while it was down arrived when it came back, and `invigil start --fake` with `invigil test cloud` timed 5 of 5 alerts back from it. A run against the real cloud broker is still to do.
+
+To check the bridge without the unit, with `invigil start` running:
+
+```powershell
+python -m invigil test cloud --check
+```
+
+It subscribes to the cloud broker, publishes three check messages on the laptop's broker (address `000000000000`, type `allowed`, so the dashboard raises no alert) and waits for each to come back from the cloud. It prints `CLOUD BRIDGE WORKS` or says what failed: the host name, the port, the TLS certificate or the login.
 
 To measure how long an alert takes to reach the cloud, run `python -m invigil test cloud` on the real unit with a banned device switched on. The test subscribes to the cloud broker too and, for each alert, records the time from the laptop to the cloud broker and back; the time to reach the broker is at most that. Results go to `docs/results/<date>-live-tests/cloud.csv` and `report.md`.
 

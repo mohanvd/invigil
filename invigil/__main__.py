@@ -1,4 +1,4 @@
-"""python -m invigil start | stop | status | calibrate | shortcut"""
+"""python -m invigil start | stop | status | demo | test | results | calibrate | shortcut"""
 
 from __future__ import annotations
 
@@ -11,12 +11,13 @@ import webbrowser
 from datetime import datetime
 from pathlib import Path
 
-from invigil import ROOT, beacon, broker, calibrate, dashboard, livetest, monitor, ntp, procs
+from invigil import ROOT, STATE_DIR, beacon, broker, calibrate, dashboard, livetest, monitor, ntp, procs, results
 from server import contract
 from server.config import load_config
 from server.detector import models_present
 from server.logger import session_dir
 
+BROWSER_PROFILE = STATE_DIR / "projector-browser"
 STATUS_LISTEN_S = 12  # a little over the unit's 10 s status interval
 REFRESH_S = 2
 
@@ -128,6 +129,8 @@ def preflight(cfg) -> list[str]:
 
 
 def ensure_dashboard() -> bool:
+    # The Results page bundles the newest numbers from docs/results.
+    results.write()
     if dashboard.needs_install():
         print("The dashboard needs its packages installed first (pnpm install, about 300 MB, needs internet).")
         if not ask_yes("Install them now?"):
@@ -184,6 +187,11 @@ def cmd_start(args) -> int:
         # The unit finds the broker through this (docs/firmware.md, Finding the broker).
         records.append(procs.spawn("beacon", [sys.executable, "-m", "invigil.beacon"]))
         procs.save_run(records)
+        if getattr(args, "fake", False):
+            # Stands in for the unit, to rehearse with no hardware. Its numbers are placeholders.
+            records.append(procs.spawn("fake-unit", [sys.executable, "-m", "server.fake_publisher"]))
+            procs.save_run(records)
+            print("Fake unit on: the readings are made up, not measured. Switch the real unit off.")
 
         name = args.session or f"live-{datetime.now():%H%M%S}"
         out = session_dir(Path("data/raw"), name)
@@ -212,7 +220,8 @@ def cmd_start(args) -> int:
         return 1
 
     print(f"Started. Logs are in {procs.LOG_DIR}. Stop everything with: invigil stop")
-    return show_status(args, records, live=True, wait_for_unit=True, clock=clock, open_url=url)
+    return show_status(args, records, live=True, wait_for_unit=True, clock=clock, open_url=url,
+                       fullscreen=getattr(args, "fullscreen", False))
 
 
 def wait_for_port(port: int, timeout: float) -> bool:
@@ -224,7 +233,8 @@ def wait_for_port(port: int, timeout: float) -> bool:
     return False
 
 
-def show_status(args, records, live: bool, wait_for_unit: bool, clock=None, open_url: str | None = None) -> int:
+def show_status(args, records, live: bool, wait_for_unit: bool, clock=None, open_url: str | None = None,
+                fullscreen: bool = False) -> int:
     cfg = load_config()
     clock = clock or ntp.check_clock(args.ntp_server)
     mon = monitor.UnitMonitor()
@@ -238,7 +248,10 @@ def show_status(args, records, live: bool, wait_for_unit: bool, clock=None, open
             if open_url:
                 print(f"Opening {open_url}")
                 print("In the dashboard, enter the MQTT password once in Settings (it is kept for that tab only).")
-                webbrowser.open(open_url)
+                if fullscreen:
+                    print(dashboard.open_fullscreen(open_url, BROWSER_PROFILE))
+                else:
+                    webbrowser.open(open_url)
                 time.sleep(1)
         elif not live:
             print(f"Listening for {STATUS_LISTEN_S} s ...")
@@ -296,6 +309,8 @@ def cmd_test(args) -> int:
             livetest.run_range(hub, cfg, folder, args.name, tuple(args.distances), args.tries, args.seconds)
         elif args.which == "falsealarm":
             livetest.run_falsealarm(hub, cfg, folder, args.minutes)
+        elif args.which == "cloud" and args.check:
+            return 0 if livetest.run_cloud_check(client, cfg) else 1
         elif args.which == "cloud":
             livetest.run_cloud(hub, cfg, folder, args.alerts)
         elif args.which == "whitelist":
@@ -315,6 +330,45 @@ def cmd_test(args) -> int:
     finally:
         monitor.close(client)
     print(f"Results: {folder}")
+    return 0
+
+
+def cmd_results(args) -> int:
+    return results.main()
+
+
+def cmd_demo(args) -> int:
+    """The dashboard full screen for a projector.
+
+    With --fake: the whole laptop side with a fake unit, in Live mode (invigil start --fake).
+    Without: Demo data generated in the browser, nothing else running.
+    """
+    if args.fake:
+        args.session = args.session or f"demo-{datetime.now():%H%M%S}"
+        args.fullscreen = True
+        return cmd_start(args)
+    records = [r for r in procs.load_run() if procs.is_running(r)]
+    web = describe_process(records, "dashboard")
+    if web is None:
+        if broker.port_open(args.port):
+            print(f"Port {args.port} is in use. Pick another one with --port.")
+            return 1
+        if not ensure_dashboard():
+            return 1
+        web = procs.spawn("dashboard", dashboard.serve_cmd(args.port), url=f"http://127.0.0.1:{args.port}")
+        records.append(web)
+        procs.save_run(records)
+        if not wait_for_port(args.port, 10):
+            print("The dashboard server did not start. Its log:\n" + procs.tail(web["log"]))
+            stop_all([web])
+            return 1
+        port = args.port
+    else:
+        port = int(web["url"].rsplit(":", 1)[1])
+    url = dashboard.demo_url(port, args.page)
+    print(f"Dashboard with Demo data: {url}")
+    print(dashboard.open_fullscreen(url, BROWSER_PROFILE))
+    print(f"Logs are in {procs.LOG_DIR}. Stop it with: invigil stop")
     return 0
 
 
@@ -377,6 +431,16 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--port", type=int, default=dashboard.PORT, help="dashboard port (default: 8080)")
     p.set_defaults(func=cmd_start)
 
+    p.add_argument("--fake", action="store_true", help="also start a fake unit, to rehearse with no hardware")
+    p.add_argument("--fullscreen", action="store_true", help="open the dashboard full screen, for a projector")
+
+    p = sub.add_parser("demo", help="the dashboard full screen for a projector (Demo data, or --fake for a fake unit)")
+    p.add_argument("--fake", action="store_true", help="start everything with a fake unit and show it in Live mode")
+    p.add_argument("--page", default="live", choices=("live", "results", "how"), help="page to open (default: live)")
+    p.add_argument("--session", help="with --fake: logger session name (default: demo-<time>)")
+    p.add_argument("--port", type=int, default=dashboard.PORT, help="dashboard port (default: 8080)")
+    p.set_defaults(func=cmd_demo)
+
     sub.add_parser("stop", help="stop what start started").set_defaults(func=cmd_stop)
     sub.add_parser("status", help="show the status screen").set_defaults(func=cmd_status)
 
@@ -393,12 +457,17 @@ def main(argv: list[str] | None = None) -> int:
     q.add_argument("--minutes", type=float, default=livetest.FALSEALARM_MINUTES)
     q = tsub.add_parser("cloud", help="time for an alert to reach the cloud broker and come back")
     q.add_argument("--alerts", type=int, default=livetest.CLOUD_ALERTS)
+    q.add_argument("--check", action="store_true",
+                   help="only check that the bridge works, with no unit: a test message to the cloud and back")
     q = tsub.add_parser("whitelist", help="find a device's hash and put it in server/config.toml")
     q.add_argument("action", choices=("list", "learn", "add"))
     q.add_argument("hashes", nargs="*", help="for add: 12-char hashes")
     q.add_argument("--label", default="laptop", help="for learn: what the device is called")
     q.add_argument("--save", action="store_true", help="for learn: add the hash and restart the detector")
     p.set_defaults(func=cmd_test)
+
+    sub.add_parser("results", help="bring the newest numbers in docs/results to the dashboard's Results page") \
+        .set_defaults(func=cmd_results)
 
     p = sub.add_parser("calibrate", help="guided RSSI calibration from 0.5 to 3.5 m")
     p.add_argument("--type", choices=calibrate.TYPES)

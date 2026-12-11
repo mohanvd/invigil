@@ -1,4 +1,4 @@
-import { ChartColumnIcon, HistoryIcon, RadioIcon, SettingsIcon } from "lucide-react"
+import { ChartColumnIcon, HistoryIcon, InfoIcon, RadioIcon, SettingsIcon } from "lucide-react"
 import type { ComponentProps, ReactNode } from "react"
 
 import { PAGES, pageHref } from "@/app/routes"
@@ -23,6 +23,7 @@ const ICONS: Record<PageId, ReactNode> = {
   live: <RadioIcon />,
   sessions: <HistoryIcon />,
   results: <ChartColumnIcon />,
+  how: <InfoIcon />,
   unit: <UnitIcon />,
   settings: <SettingsIcon />,
 }

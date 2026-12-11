@@ -53,7 +53,7 @@ The message formats are in the [MQTT contract](docs/contract.md).
 
 ## Status
 
-Invigil is a Grade 12 school capstone and a work in progress. **The sensor unit is built and runs the firmware**, but no calibration, accuracy or range figure exists yet.
+Invigil is a Grade 12 school capstone. **The sensor unit is built and runs the firmware, and all six design requirements were met in the 2026-12-07 tests** ([live tests](docs/results/2026-12-07-live-tests/report.md), [model v2](docs/results/2026-11-23-model-v2/report.md)). The dashboard's Results page shows the same numbers.
 
 Working on the real unit (first run 2026-10-26, see [docs/results](docs/results/)):
 
@@ -69,7 +69,8 @@ Also working, and testable on a laptop with no hardware:
 - **Detector** (`server/detector.py`): runs the trained models on live 5 s windows about once a second and publishes detections on MQTT. Allowed devices come from a whitelist in `server/config.toml`.
 - **Fake publisher** (`server/fake_publisher.py`): stands in for the unit and publishes readings in the right format. The numbers are placeholders, not physics.
 - **ML pipeline** (`ml/`): turns logged sessions into features, trains both models, and tests them on held-out sessions. It has only been run on synthetic data, which proves the code runs and nothing more.
-- **Dashboard** (`dashboard/`): the web app, with a Demo source that needs no broker and a Live source that reads Mosquitto over WebSockets. Alerts and sessions only exist in Demo so far, and no test results exist at all. See [Dashboard](#dashboard).
+- **Dashboard** (`dashboard/`): the web app, with a Demo source that needs no broker and a Live source that reads Mosquitto over WebSockets. Sessions only exist in Demo so far. The Results page shows the measured results from `docs/results`, and How it works explains the system for a projector. See [Dashboard](#dashboard).
+- **Cloud bridge**: Mosquitto on the laptop forwards only the alerts to a cloud MQTT broker over TLS ([setup](docs/setup.md#cloud-bridge-optional)). Checked against a stand-in broker; the run against the real cloud broker is still to do.
 - **Tests** for the contract, the logger, the fake publisher, the ML pipeline, the launcher and the dashboard's data layer.
 
 Not started: the calibration runs, the real dataset, and the digital twin.
@@ -214,7 +215,9 @@ The dashboard reads everything through one data interface with two sources. Pick
 
 In Live, the alerts, the hall map and the `NEAR` banner fill from the detector's messages ([Detections](docs/contract.md#detections)), so the detector must be running (`invigil start` runs it). Sessions only fills in Demo until the server has an API for it.
 
-Demo never shows a result. On the Results page every requirement is pending in both sources, and the confusion matrices and the RSSI chart in Demo are marked as sample data.
+The Results page shows the measured results in both sources: `python -m invigil results` writes them from the CSV files in `docs/results` to `src/data/measured-results.json`, which the build bundles, so the page and each test's `report.md` show the same numbers. Only when nothing has been measured does Demo show sample figures, marked as such. The How it works page reads its text from [docs/site-text.md](docs/site-text.md).
+
+For a projector, `python -m invigil demo` opens the dashboard full screen with Demo data, and `python -m invigil demo --fake` runs everything with a fake unit in Live mode ([launcher](docs/setup.md#the-launcher-everything-from-one-command)).
 
 ### Run it against the fake publisher
 
@@ -295,16 +298,16 @@ The hall size and the seat positions on the map are placeholders in `dashboard/s
 
 ## Design requirements
 
-The prototype is tested against these six requirements. First results on the 2026-11-22 calibration sessions are in [model v2](docs/results/2026-11-23-model-v2/report.md); none is a final result yet.
+The prototype is tested against these six requirements. Live results are from [2026-12-07](docs/results/2026-12-07-live-tests/report.md) (a phone, one room); accuracy is on sessions the model never saw ([model v2](docs/results/2026-11-23-model-v2/report.md)).
 
-| # | Requirement | Target |
-| --- | --- | --- |
-| 1 | Response time | At most 5 s from when a device starts transmitting |
-| 2 | Device type accuracy | At least 85% on held-out sessions |
-| 3 | Near / not-near accuracy | At least 80% on held-out sessions. Near means under 1 m from the unit. This replaced three distance bands (near, mid, far) because calibration showed RSSI cannot separate 1.5 m from 3.5 m indoors with one unit |
-| 4 | Alert latency | Unit to dashboard within 2 s |
-| 5 | False alarms | At most 1 per exam hour |
-| 6 | Detection range | At least 3 m, covering a 6-seat mini hall |
+| # | Requirement | Target | Result |
+| --- | --- | --- | --- |
+| 1 | Response time | At most 5 s from when a device starts transmitting | Median 1.25 s, 20 of 20 within 5 s |
+| 2 | Device type accuracy | At least 85% on held-out sessions | 100% of 1,256 windows (phones and an earpiece; the smartwatch is not fully tested) |
+| 3 | Near / not-near accuracy | At least 80% on held-out sessions. Near means under 1 m from the unit. This replaced three distance bands (near, mid, far) because calibration showed RSSI cannot separate 1.5 m from 3.5 m indoors with one unit | 84.2% balanced accuracy |
+| 4 | Alert latency | Unit to dashboard within 2 s | p95 0.53 s to the screen, 10 of 10 within 2 s |
+| 5 | False alarms | At most 1 per exam hour | 0 in 60 minutes, one room |
+| 6 | Detection range | At least 3 m, covering a 6-seat mini hall | Phone found 10 of 10 at 3 m and at 3.5 m |
 
 ## Roadmap
 

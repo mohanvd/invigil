@@ -1,0 +1,240 @@
+{
+  "name": "2026-12-07-live-tests and 2026-11-23-model-v2",
+  "sample": false,
+  "generatedAt": 1796976029910,
+  "requirements": [
+    {
+      "id": 1,
+      "value": 1.247,
+      "note": "Median of 20 live trials, switch on to alert. 20 of 20 within 5 s."
+    },
+    {
+      "id": 2,
+      "value": 100.0,
+      "note": "1256 windows from sessions the model never saw, phone and earpiece only. The smartwatch is not fully tested."
+    },
+    {
+      "id": 3,
+      "value": 84.2383,
+      "note": "Balanced accuracy (mean of the near and not-near recalls) on 1256 windows from sessions the model never saw. Plain accuracy 89.6%."
+    },
+    {
+      "id": 4,
+      "value": 0.531,
+      "note": "p95 of 10 live trials, unit reading to the alert on screen (median 0.33 s). 10 of 10 within 2 s."
+    },
+    {
+      "id": 5,
+      "value": 0.0,
+      "note": "0 alerts in 60 minutes with only allowed devices, in one room."
+    },
+    {
+      "id": 6,
+      "value": 3.5,
+      "note": "10 of 10 at 3 m; 10 of 10 at 3.5 m. Phone only."
+    }
+  ],
+  "typeMatrix": {
+    "labels": [
+      "phone",
+      "earpiece"
+    ],
+    "counts": [
+      [
+        876,
+        0
+      ],
+      [
+        0,
+        380
+      ]
+    ]
+  },
+  "bandMatrix": {
+    "labels": [
+      "near",
+      "not_near"
+    ],
+    "counts": [
+      [
+        167,
+        53
+      ],
+      [
+        77,
+        959
+      ]
+    ]
+  },
+  "rssiByDistance": [
+    {
+      "session": "earpiece B class 0.5 m",
+      "type": "earpiece",
+      "band": "near",
+      "distanceM": 0.5,
+      "rssi": -61.0
+    },
+    {
+      "session": "earpiece B class 1 m",
+      "type": "earpiece",
+      "band": "not_near",
+      "distanceM": 1.0,
+      "rssi": -72.0
+    },
+    {
+      "session": "earpiece B class 1.5 m",
+      "type": "earpiece",
+      "band": "not_near",
+      "distanceM": 1.5,
+      "rssi": -85.0
+    },
+    {
+      "session": "earpiece B class 2 m",
+      "type": "earpiece",
+      "band": "not_near",
+      "distanceM": 2.0,
+      "rssi": -78.0
+    },
+    {
+      "session": "earpiece B class 2.5 m",
+      "type": "earpiece",
+      "band": "not_near",
+      "distanceM": 2.5,
+      "rssi": -83.0
+    },
+    {
+      "session": "earpiece B class 3 m",
+      "type": "earpiece",
+      "band": "not_near",
+      "distanceM": 3.0,
+      "rssi": -77.0
+    },
+    {
+      "session": "earpiece B class 3.5 m",
+      "type": "earpiece",
+      "band": "not_near",
+      "distanceM": 3.5,
+      "rssi": -80.0
+    },
+    {
+      "session": "phone B 0.5 m",
+      "type": "phone",
+      "band": "near",
+      "distanceM": 0.5,
+      "rssi": -64.0
+    },
+    {
+      "session": "phone B 1 m",
+      "type": "phone",
+      "band": "not_near",
+      "distanceM": 1.0,
+      "rssi": -66.0
+    },
+    {
+      "session": "phone B 1.5 m",
+      "type": "phone",
+      "band": "not_near",
+      "distanceM": 1.5,
+      "rssi": -78.0
+    },
+    {
+      "session": "phone B 2 m",
+      "type": "phone",
+      "band": "not_near",
+      "distanceM": 2.0,
+      "rssi": -79.0
+    },
+    {
+      "session": "phone B 2.5 m",
+      "type": "phone",
+      "band": "not_near",
+      "distanceM": 2.5,
+      "rssi": -78.0
+    },
+    {
+      "session": "phone B 3 m",
+      "type": "phone",
+      "band": "not_near",
+      "distanceM": 3.0,
+      "rssi": -79.0
+    },
+    {
+      "session": "phone B 3.5 m",
+      "type": "phone",
+      "band": "not_near",
+      "distanceM": 3.5,
+      "rssi": -79.0
+    },
+    {
+      "session": "phone B class 0.5 m",
+      "type": "phone",
+      "band": "near",
+      "distanceM": 0.5,
+      "rssi": -61.0
+    },
+    {
+      "session": "phone B class 1 m",
+      "type": "phone",
+      "band": "not_near",
+      "distanceM": 1.0,
+      "rssi": -74.0
+    },
+    {
+      "session": "phone B class 1.5 m",
+      "type": "phone",
+      "band": "not_near",
+      "distanceM": 1.5,
+      "rssi": -86.0
+    },
+    {
+      "session": "phone C class 0.5 m",
+      "type": "phone",
+      "band": "near",
+      "distanceM": 0.5,
+      "rssi": -65.0
+    },
+    {
+      "session": "phone C class 1 m",
+      "type": "phone",
+      "band": "not_near",
+      "distanceM": 1.0,
+      "rssi": -78.0
+    },
+    {
+      "session": "phone C class 1.5 m",
+      "type": "phone",
+      "band": "not_near",
+      "distanceM": 1.5,
+      "rssi": -95.0
+    },
+    {
+      "session": "phone C class 2 m",
+      "type": "phone",
+      "band": "not_near",
+      "distanceM": 2.0,
+      "rssi": -95.0
+    },
+    {
+      "session": "phone C class 2.5 m",
+      "type": "phone",
+      "band": "not_near",
+      "distanceM": 2.5,
+      "rssi": -98.0
+    },
+    {
+      "session": "phone C class 3 m",
+      "type": "phone",
+      "band": "not_near",
+      "distanceM": 3.0,
+      "rssi": -91.5
+    },
+    {
+      "session": "phone C class 3.5 m",
+      "type": "phone",
+      "band": "not_near",
+      "distanceM": 3.5,
+      "rssi": -99.0
+    }
+  ],
+  "cloud": null
+}

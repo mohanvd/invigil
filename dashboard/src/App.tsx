@@ -9,6 +9,7 @@ import { DemoNotice } from "@/components/demo-notice"
 import { SiteHeader } from "@/components/site-header"
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar"
 import { TooltipProvider } from "@/components/ui/tooltip"
+import { HowItWorksPage } from "@/pages/how-it-works"
 import { LivePage } from "@/pages/live"
 import { ResultsPage } from "@/pages/results"
 import { SessionsPage } from "@/pages/sessions"
@@ -19,6 +20,7 @@ const PAGE_COMPONENT: Record<PageId, () => React.ReactNode> = {
   live: LivePage,
   sessions: SessionsPage,
   results: ResultsPage,
+  how: HowItWorksPage,
   unit: UnitPage,
   settings: SettingsPage,
 }
